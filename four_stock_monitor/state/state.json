@@ -1,7 +1,8 @@
 {
   "fired": {
     "tencent:buy:T1": "2026-11-17",
-    "tencent:buy:T2": "2026-11-19"
+    "tencent:buy:T2": "2026-11-19",
+    "tencent:nearbuy:T3": "2026-12-04"
   },
   "reminded": {
     "open": "2026-12-03",
@@ -10,6 +11,6 @@
   "newsSeen": {
     "腾讯Chatterfly产品负责人：押注语音作为下一代AI入口的机会_7x24快讯_新浪财经 - 新浪网": "2026-12-01"
   },
-  "lastRun": "2026-12-03T09:00:46.097Z",
-  "lastMode": "daily"
+  "lastRun": "2026-12-04T01:35:05.979Z",
+  "lastMode": "intraday"
 }
