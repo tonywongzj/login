@@ -1,10 +1,7 @@
 {
   "fired": {
     "tencent:buy:T1": "2026-11-17",
-    "tencent:buy:T2": "2026-11-19",
-    "tencent:nearbuy:T3": "2026-12-07",
-    "hesai:nearbuy:H1a": "2026-12-07",
-    "hesai:nearbuy:H1b": "2026-12-07"
+    "tencent:buy:T2": "2026-11-19"
   },
   "reminded": {
     "open": "2026-12-07",
@@ -13,6 +10,6 @@
   "newsSeen": {
     "从专业收音到Agent大脑 猛玛联合腾讯WorkBuddy重构AI办公语音入口 - 新浪财经": "2026-12-04"
   },
-  "lastRun": "2026-12-07T05:30:34.429Z",
+  "lastRun": "2026-12-07T06:30:34.262Z",
   "lastMode": "intraday"
 }
