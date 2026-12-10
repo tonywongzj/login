@@ -1,16 +1,15 @@
 {
   "fired": {
     "tencent:buy:T1": "2026-11-17",
-    "tencent:buy:T2": "2026-11-19",
-    "news:2026-12-09": "2026-12-09"
+    "tencent:buy:T2": "2026-11-19"
   },
   "reminded": {
     "open": "2026-12-10",
-    "daily": "2026-12-09"
+    "daily": "2026-12-10"
   },
   "newsSeen": {
     "阿里、腾讯、字节集体重组AI To B业务，办公入口争夺战白热化！ - 富途牛牛": "2026-12-09"
   },
-  "lastRun": "2026-12-10T08:30:33.525Z",
-  "lastMode": "intraday"
+  "lastRun": "2026-12-10T09:00:47.903Z",
+  "lastMode": "daily"
 }
