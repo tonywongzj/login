@@ -4,12 +4,10 @@
     "tencent:buy:T2": "2026-11-19"
   },
   "reminded": {
-    "open": "2026-12-11",
+    "open": "2026-12-14",
     "daily": "2026-12-11"
   },
-  "newsSeen": {
-    "阿里、腾讯、字节集体重组AI To B业务，办公入口争夺战白热化！ - 富途牛牛": "2026-12-09"
-  },
-  "lastRun": "2026-12-11T15:55:54.997Z",
-  "lastMode": "intraday"
+  "newsSeen": {},
+  "lastRun": "2026-12-14T01:35:19.859Z",
+  "lastMode": "open"
 }
