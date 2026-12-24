@@ -1,13 +1,13 @@
 {
   "fired": {
     "tencent:buy:T1": "2026-11-17",
-    "tencent:nearbuy:T2": "2026-12-23"
+    "tencent:buy:T2": "2026-12-24"
   },
   "reminded": {
-    "open": "2026-12-23",
+    "open": "2026-12-24",
     "daily": "2026-12-23"
   },
   "newsSeen": {},
-  "lastRun": "2026-12-23T14:30:09.175Z",
-  "lastMode": "intraday"
+  "lastRun": "2026-12-24T01:35:24.596Z",
+  "lastMode": "open"
 }
