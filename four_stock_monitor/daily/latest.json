@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-29",
+  "today": "2026-12-30",
   "version": "v1.1",
   "planCapitalCny": 10000000,
   "investedCny": 234416.00000000003,
@@ -18,29 +18,29 @@
       "score3R": 25,
       "budgetCny": 5000000,
       "quote": {
-        "price": 348.2,
-        "prevClose": 351.8,
-        "high": 356,
-        "low": 347.8,
-        "time": "2026/12/29 16:08:11",
+        "price": 352.8,
+        "prevClose": 348.2,
+        "high": 357.4,
+        "low": 345.8,
+        "time": "2026/12/30 16:08:53",
         "source": "tencent",
         "stale": false
       },
-      "price": 348.2,
+      "price": 352.8,
       "signals": [
         {
           "type": "BUY",
           "tag": "买入",
           "key": "tencent:buy:T1",
           "push": true,
-          "msg": "腾讯控股 触发 T1：现价 348.2 ≤ 390，买 4,300 股（≈¥136.3万，折价 46.4%）"
+          "msg": "腾讯控股 触发 T1：现价 352.8 ≤ 390，买 4,300 股（≈¥138.1万，折价 45.7%）"
         },
         {
           "type": "BUY",
           "tag": "买入",
           "key": "tencent:buy:T2",
           "push": true,
-          "msg": "腾讯控股 触发 T2：现价 348.2 ≤ 360，买 5,300 股（≈¥167.9万，折价 46.4%）"
+          "msg": "腾讯控股 触发 T2：现价 352.8 ≤ 360，买 5,300 股（≈¥170.2万，折价 45.7%）"
         }
       ],
       "l1": [
@@ -84,7 +84,7 @@
           "filled": false,
           "discount": 0.4,
           "amountCny": 1526070,
-          "distance": -0.10717948717948722,
+          "distance": -0.0953846153846154,
           "status": "已触发"
         },
         {
@@ -94,7 +94,7 @@
           "filled": false,
           "discount": 0.4461538461538461,
           "amountCny": 1736280,
-          "distance": -0.032777777777777795,
+          "distance": -0.020000000000000018,
           "status": "已触发"
         },
         {
@@ -104,7 +104,7 @@
           "filled": false,
           "discount": 0.49230769230769234,
           "amountCny": 1741740,
-          "distance": 0.055151515151515174,
+          "distance": 0.06909090909090909,
           "status": "未到"
         }
       ],
@@ -113,30 +113,30 @@
           "premium": 0.15,
           "action": "减 1/3",
           "price": 748,
-          "distance": 1.1481906950028722,
+          "distance": 1.1201814058956914,
           "status": "未到"
         },
         {
           "premium": 0.3,
           "action": "减到半仓",
           "price": 845,
-          "distance": 1.4267662263067202,
+          "distance": 1.3951247165532878,
           "status": "未到"
         },
         {
           "premium": 0.5,
           "action": "清仓",
           "price": 975,
-          "distance": 1.8001148765077541,
+          "distance": 1.7636054421768708,
           "status": "未到"
         }
       ],
-      "discount": 0.4643076923076923,
+      "discount": 0.4572307692307692,
       "zone": "加仓区",
-      "impliedReturn": 0.32979680582659743,
+      "impliedReturn": 0.3239919631771193,
       "discountRange": [
-        0.40983050847457625,
-        0.5163888888888889
+        0.40203389830508474,
+        0.51
       ]
     },
     {
@@ -152,15 +152,15 @@
       "score3R": 25,
       "budgetCny": 2500000,
       "quote": {
-        "price": 1532,
-        "prevClose": 1528,
-        "high": 1542,
-        "low": 1523,
-        "time": "20261229161445",
+        "price": 1568,
+        "prevClose": 1532,
+        "high": 1575,
+        "low": 1529,
+        "time": "20261230161456",
         "source": "tencent",
         "stale": false
       },
-      "price": 1532,
+      "price": 1568,
       "signals": [],
       "l1": [
         {
@@ -203,7 +203,7 @@
           "filled": false,
           "discount": 0.3576483396842678,
           "amountCny": 944000,
-          "distance": 0.29830508474576267,
+          "distance": 0.3288135593220338,
           "status": "未到"
         },
         {
@@ -213,7 +213,7 @@
           "filled": false,
           "discount": 0.4066412629286881,
           "amountCny": 872000,
-          "distance": 0.40550458715596327,
+          "distance": 0.4385321100917432,
           "status": "未到"
         },
         {
@@ -223,7 +223,7 @@
           "filled": false,
           "discount": 0.45563418617310836,
           "amountCny": 600000,
-          "distance": 0.532,
+          "distance": 0.5680000000000001,
           "status": "未到"
         }
       ],
@@ -232,30 +232,30 @@
           "premium": 0.15,
           "action": "减 1/3",
           "price": 2113,
-          "distance": 0.37924281984334196,
+          "distance": 0.3475765306122449,
           "status": "未到"
         },
         {
           "premium": 0.3,
           "action": "减到半仓",
           "price": 2388,
-          "distance": 0.5587467362924281,
+          "distance": 0.5229591836734695,
           "status": "未到"
         },
         {
           "premium": 0.5,
           "action": "清仓",
           "price": 2756,
-          "distance": 0.7989556135770235,
+          "distance": 0.7576530612244898,
           "status": "未到"
         }
       ],
-      "discount": 0.16603157321720197,
+      "discount": 0.14643440391943385,
       "zone": "持有区",
-      "impliedReturn": 0.14737985136097387,
+      "impliedReturn": 0.13853081131915368,
       "discountRange": [
-        0.07151515151515153,
-        0.2526829268292683
+        0.049696969696969684,
+        0.23512195121951218
       ]
     },
     {
@@ -271,15 +271,15 @@
       "score3R": 21,
       "budgetCny": 1500000,
       "quote": {
-        "price": 140.9,
-        "prevClose": 138.2,
-        "high": 141.9,
-        "low": 138.3,
-        "time": "2026/12/29 16:08:11",
+        "price": 143.4,
+        "prevClose": 140.9,
+        "high": 144.3,
+        "low": 140.6,
+        "time": "2026/12/30 16:08:53",
         "source": "tencent",
         "stale": false
       },
-      "price": 140.9,
+      "price": 143.4,
       "signals": [],
       "l1": [
         {
@@ -328,7 +328,7 @@
           "filled": false,
           "discount": 0.4,
           "amountCny": 448539,
-          "distance": 0.5150537634408603,
+          "distance": 0.5419354838709678,
           "status": "未到"
         },
         {
@@ -338,7 +338,7 @@
           "filled": false,
           "discount": 0.4516129032258065,
           "amountCny": 525980,
-          "distance": 0.6576470588235295,
+          "distance": 0.6870588235294117,
           "status": "未到"
         },
         {
@@ -348,7 +348,7 @@
           "filled": false,
           "discount": 0.49677419354838714,
           "amountCny": 525252,
-          "distance": 0.8064102564102564,
+          "distance": 0.8384615384615386,
           "status": "未到"
         }
       ],
@@ -357,30 +357,30 @@
           "premium": 0.15,
           "action": "减 1/3",
           "price": 178,
-          "distance": 0.26330731014904174,
+          "distance": 0.24128312412831243,
           "status": "未到"
         },
         {
           "premium": 0.3,
           "action": "减到半仓",
           "price": 202,
-          "distance": 0.4336408800567777,
+          "distance": 0.4086471408647141,
           "status": "未到"
         },
         {
           "premium": 0.5,
           "action": "清仓",
           "price": 233,
-          "distance": 0.6536550745209369,
+          "distance": 0.6248256624825661,
           "status": "未到"
         }
       ],
-      "discount": 0.09096774193548385,
+      "discount": 0.07483870967741935,
       "zone": "持有区",
-      "impliedReturn": 0.11488650126229993,
+      "impliedReturn": 0.10836959705746119,
       "discountRange": [
-        -0.1741666666666668,
-        0.2955
+        -0.19500000000000006,
+        0.2829999999999999
       ]
     },
     {
@@ -396,15 +396,15 @@
       "score3R": 19,
       "budgetCny": 1000000,
       "quote": {
-        "price": 16.89,
-        "prevClose": 17.23,
-        "high": 17.58,
-        "low": 16.77,
-        "time": "2026/12/29 16:08:10",
+        "price": 16.25,
+        "prevClose": 16.89,
+        "high": 16.87,
+        "low": 15.95,
+        "time": "2026/12/30 16:08:50",
         "source": "tencent",
         "stale": false
       },
-      "price": 16.89,
+      "price": 16.25,
       "signals": [],
       "l1": [
         {
@@ -443,7 +443,7 @@
         "shares": 20000,
         "avgCost": 12.88,
         "costCny": 234416.00000000003,
-        "valueCny": 307398
+        "valueCny": 295750
       },
       "buyLadder": [
         {
@@ -454,7 +454,7 @@
           "note": "第一档前半笔",
           "discount": 0.41871921182266003,
           "amountCny": 171808,
-          "distance": 0.43135593220338975,
+          "distance": 0.3771186440677965,
           "status": "未到"
         },
         {
@@ -467,7 +467,7 @@
           "conditionMet": false,
           "discount": 0.41871921182266003,
           "amountCny": 171808,
-          "distance": 0.43135593220338975,
+          "distance": 0.3771186440677965,
           "status": "未到"
         },
         {
@@ -477,7 +477,7 @@
           "filled": false,
           "discount": 0.46798029556650245,
           "amountCny": 422604.00000000006,
-          "distance": 0.5638888888888889,
+          "distance": 0.5046296296296295,
           "status": "未到"
         }
       ],
@@ -486,30 +486,30 @@
           "premium": 0.15,
           "action": "减 1/3",
           "price": 23.3,
-          "distance": 0.37951450562462985,
+          "distance": 0.433846153846154,
           "status": "未到"
         },
         {
           "premium": 0.3,
           "action": "减到半仓",
           "price": 26.4,
-          "distance": 0.5630550621669625,
+          "distance": 0.6246153846153846,
           "status": "未到"
         },
         {
           "premium": 0.5,
           "action": "清仓",
           "price": 30.5,
-          "distance": 0.8058022498519835,
+          "distance": 0.8769230769230769,
           "status": "未到"
         }
       ],
-      "discount": 0.1679802955665025,
+      "discount": 0.1995073891625616,
       "zone": "持有区",
-      "impliedReturn": 0.14827493488888366,
+      "impliedReturn": 0.16315603857428163,
       "discountRange": [
-        -0.055625000000000036,
-        0.3503846153846154
+        -0.015625,
+        0.375
       ],
       "riskLine": {
         "price": 9.82,
@@ -526,7 +526,7 @@
       "tag": "买入",
       "key": "tencent:buy:T1",
       "push": true,
-      "msg": "腾讯控股 触发 T1：现价 348.2 ≤ 390，买 4,300 股（≈¥136.3万，折价 46.4%）",
+      "msg": "腾讯控股 触发 T1：现价 352.8 ≤ 390，买 4,300 股（≈¥138.1万，折价 45.7%）",
       "stock": "tencent"
     },
     {
@@ -534,14 +534,215 @@
       "tag": "买入",
       "key": "tencent:buy:T2",
       "push": true,
-      "msg": "腾讯控股 触发 T2：现价 348.2 ≤ 360，买 5,300 股（≈¥167.9万，折价 46.4%）",
+      "msg": "腾讯控股 触发 T2：现价 352.8 ≤ 360，买 5,300 股（≈¥170.2万，折价 45.7%）",
       "stock": "tencent"
+    },
+    {
+      "type": "NEWS",
+      "tag": "预警",
+      "key": "news:2026-12-30",
+      "push": true,
+      "details": [
+        {
+          "stock": "腾讯控股",
+          "title": "腾讯云AI网关发布新版本，通过单一入口统一管理AI调用 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2FCSTAyaWk1RlVsaWlQY3psemFkWlZ0cXprcUxocnFFSURUNTBoem43VVpjd1p5V2ZtQWZ4VG1uOVhRUGZ6ellkMWNhUW1uVG5SNlYtTnBBNzBlekYybG1TTEM2YXdYY18tV2s3UlVPV05UUFFleWdJVWkwMWFSbndoV1NkTUxvWnVoX1VGR0JfZWtFakk2eDFMWmg1T2NiREJJY1pqVVVGUQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:00:00 GMT",
+          "source": "Moomoo",
+          "l1": [
+            {
+              "id": "TC-3",
+              "text": "微信 DAU 同比 −5% 且视频号+小程序使用时长份额连续 4 季度下滑（AI 原生入口替代）",
+              "keywords": [
+                "AI 入口"
+              ]
+            }
+          ]
+        }
+      ],
+      "msg": "1 条新闻命中 L1 关键词，需人工核查（腾讯控股 1）"
     }
   ],
   "news": {
     "tencent": {
       "ok": true,
       "items": [
+        {
+          "title": "腾讯控股(00700)出现大手买入2.36万股，成交价$356.0，涉资840.16万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMZGstUVlhSTlqV250Rm84TzZvMWhzUGFYMTZaNFByal9oV1N2c21UajZDbG5ua21sVkVHS0NqZGNwa1MxVzJDVS1hUkZzc3BtdnVLck5yd01KRGlaTWtUaFRHQTlmQ2drMkhLdFAxUnRXZUk?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:15:09 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "元宝之后，腾讯推出“小元”，个人AI助手赛道再变拥挤 - 21财经",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT1Jzald1djNyNThfNnpYc1VEVFNvR2N1cUNYRUgtcEk0SklBVW4xRVVzUDJQVnJncjI2M2MyRFRSb3lqQm5kVzljc0IyREdpUlJBOGhZdFlJQ3BlV3ZLWURGWHk3Sy1tMFdPTHcxYmhhdnU0Y2doSFZHQlBQTUZEcDgtMXBhcWJQMWRpMg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:32:00 GMT",
+          "source": "21财经",
+          "l1": []
+        },
+        {
+          "title": "12月29日港股科技ETF景顺基金份额减少1亿份，重仓股腾讯控股、美团-W、小米集团-W_基金提醒_雷达 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RN0lvTEhaRkRUdURBazNnUXFRNC1ZMXN1N3pVWU5xWTZ6eFJSdjk1NEE0Y3Q3ZVZ3ZFpQQU9SaC1ZNjlqV2tSOGtQZXlZZjZ6YzdMVHRoLXR5amF6X0FnQWJR?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:46:16 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "腾讯云AI网关发布新版本，通过单一入口统一管理AI调用 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2FCSTAyaWk1RlVsaWlQY3psemFkWlZ0cXprcUxocnFFSURUNTBoem43VVpjd1p5V2ZtQWZ4VG1uOVhRUGZ6ellkMWNhUW1uVG5SNlYtTnBBNzBlekYybG1TTEM2YXdYY18tV2s3UlVPV05UUFFleWdJVWkwMWFSbndoV1NkTUxvWnVoX1VGR0JfZWtFakk2eDFMWmg1T2NiREJJY1pqVVVGUQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:00:00 GMT",
+          "source": "Moomoo",
+          "l1": [
+            {
+              "id": "TC-3",
+              "text": "微信 DAU 同比 −5% 且视频号+小程序使用时长份额连续 4 季度下滑（AI 原生入口替代）",
+              "keywords": [
+                "AI 入口"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入1.54万股，成交价$353.8，涉资544.852万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VcDczbVJ1RDZyNHF4ZWYzeXI2QU05TmR2S01XMmFYNUZ0OUt0UkFPV0JEVkduckljTG9HN3VXbFJaU0JrUjhQcmdOaGZobVB6a0QxMzUxVU9PYVVMY3BYR3JzcENTMkdlWlJubDY3a20waUU?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:15:12 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "12月29日港股通科技ETF海富通基金份额减少2000万份，重仓股腾讯控股、美团-W、小米集团-W - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aNEZISGlxX2cxUDIyZnVKLTJJZk16MlBYSUNHcldWeXRZc09CY2h0Tnd4d2dOS3kxMDRXeWNCZnFsZFZ6ejJQeURkSGZ0Z2M3Z1J3VkI5ZG50Q09maEZabm9R?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:46:10 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股-R (80700)讨论区- 股票评论- 股吧交流社区 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JWUVSVmpmQnRtX1NEakZIUmtOYWp0ZTlzM0Q4bHoxU0k2SVlMYWJhWXZZdHhZaURlRUxfdlJhR3hKTzB3Q1BCRzQycWtlSWhXTzQ5dzVodFdZMHhJSElyNDRR?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:47:09 GMT",
+          "source": "Moomoo",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出1.95万股，成交价$353.6，涉资689.52万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qV0xHZDQxMmY0SlVwZUV5d25NZ2pidGlvcjNEanozUHpzQjF5VFZnb2trVF9idVpBRy1Bb3dxMTd3cXRKMWs0YkNwWF9teHJfZEFkSWcyUlpoUUpibDhwVmVHNC1fcnBWTXF5MTN5WFozMEk?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:17:02 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "12月29日港股通科技ETF万家基金份额减少100万份，重仓股腾讯控股、阿里巴巴-W、小米集团-W - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzdTJUZmFnX3FkNFUzNGxOM2M0V0JTdFFlUUE0ZV9ibHowdlptRVhCdjBWNWlhUGxVX09la1M3dkhkc1h6ZGtJTTQzelk0QktRVGlwZExLOXhmQkRGR1hROUdn?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:37:13 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出1.61万股，成交价$353.8，涉资569.618万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BVDdENWN3Q1pXUWYwTU9TbnVGU0tGb2ZfekdCZUFlb0s5ZzdMbTdFM2FDQnc4dE4yV0I4eFVvb2JEZ1RBbGgxVWhDcm5fUlc2d2VkUmFoWF9iTU9EeG1wTXhiMWRySmZzajlBT2xJUV9wVzQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:15:10 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "12月29日恒生ETF华夏基金份额减少800万份，重仓股汇丰控股、腾讯控股、阿里巴巴-W_基金提醒_雷达 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRdXdWdVgtalNzNkhjSm1LWTJzbGtwQ2RYZGpuZnMyc3M3a2xMTEwxZDhKbVhVWHJOTk1sRF9lenVnLWtUaGt0c0UyUENnd1BiNW16b3RVLWdVTVFFRGNaYkNR?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:46:01 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出1.9万股，成交价$354.2，涉资672.98万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UGlYTVZST1V0VkVlUnZHb1hXOGZzNTZkT3ZrZkJMZXdOQ3ZMMDRsdWlKT3ZqWUszX1lOYV9BazhicUpvV2twMEg0NGxEZUh5MG9aNXczUEJOTjZFNFU3Q1hGVjNxNzktUjYxdVJKcGpqQjg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:55:03 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入1.64万股，成交价$356.2，涉资584.168万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmRWhoUlBiNXUwTnpLbmtDYmlJbXNEVDcxSHdXdEZZUE52eElqeEt6SjhkOFkyZ2dScnpiZmo3Q2w5Z05UZ3BBSHgtTnRvbEk2X3pBeFVLTmhaOFI2UVkzNXhlVUVqczN2ejFGREFIYzVqbnM?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:42:11 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入2.81万股，成交价$354.2，涉资995.302万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwVi0zMlRWaHZ5MHBNOEwxTXRRb0ZsSktkczRKaExpZU1TVVU1MXd2VXlQUkFqVXd2MEZneDFIRWVEMW05WDZBZUR4UHIwQkRQVFp0emdPcERybVBIQWRvSEpSdTktZVJxYnBVd3FyQkdibzQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:40:23 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出1.43万股，成交价$354.6，涉资507.078万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0TkJETlNUa0dDbjVUd2ZqSjVXd2E0MmM1X1ZkMTc3cDg4Y3pxVWhwZHlQUHpYMVBsV1Jjd1h6T0RRbjAxendkT0RZRjdvdjIxaEUzQ25fR2xvaF9qRUhMRDFwRElwLUQ4YllHU1VRV0dJcjg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:22:33 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入8.09万股，成交价$356.0，涉资2.88千万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92akxWdEZSODZHOWlXUXNZTXZtZGVRU2hHdVJjYmpEbkt1UDF0ckdGcXJBVWhHc0xyNmFnU3NHZ3NheEJTVm5lMjRWSkIyaF84QjdUbHhGaGkwR1Z6c2IyX0FuT0hOaXJQbEV3SDBTNXdMcmM?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:42:09 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出2.5万股，成交价$354.6，涉资886.5万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSG9SVExqdlRpekViYmpQYjBOREN3bHJ2RUFPRmxFSkhtV3pBOXZyUHJDWlVOZkNjdTBhRHh6X1dJT3lRc2ljZ1ZvUlRTV28teTdFbllCS0Q1anlsWjZISzUyY1B2aGlKa3FkdzNTRllpdFE?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:22:34 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入2.79万股，成交价$351.8，涉资981.522万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYZnd1U01xbzhkWTNUMVBmejJDTlA0d2F6VzVJSmtreU9VWkhPQVpVdHA4cjh0Ri1VQ0tKS0ZVX2xGYkFoWTBXMVJWbTlVT2k3ZVNQNkVxSmtMMWprakozZHlsUUNMMDVzdk93M0NOeWltTjg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:46:49 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出1.45万股，成交价$351.4，涉资509.53万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZV3NwWTlMaF9HWHZYRHk3R1lwWUF2QjMtVDBDSTRjcHNaVVVUMHVMcWRUUktPUGxadlU5S0d6aExMa0xMZThfRDJ3VDFPMlIwZ3QwM3R5QlB1cVh4c3FuTTRzY3hKNXJ2UUZYT29oT3o2OEk?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:25:35 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出1.75万股，成交价$351.2，涉资614.6万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxc1hYYXJsMmg5ZE5MQ0NPXzVkZHJSUkZRVTYyaFlDNWxFSEZSak12ZzN5cjZubVZWV3BMM2pzbUstV3BFN1JTcXhjNWZuQm1LbWNiME1tcUFDUllwQkplTjdBVkxoa2h4MUFGanhlVzFPOFU?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:25:39 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入2.11万股，成交价$349.0，涉资736.39万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02MVhRazZCem0zZEpoOHB1enJlUE4yekYwX2h3Qm5sbHlPSTdfTHJ3RGdnM04zMkpKaWNLVTI2eU1TQ0dyZ1ROSnR5cDR0cHZEdHpZUk1BdGhVWFA1RV9GVDQyT24xdGYxTlhwWGRYY2lnY2c?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:14:00 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入1.88万股，成交价$350.4，涉资658.752万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xYXJqN2VsUkFOemQtZmtFQ0drckU5Z1ljbFJhOEJlaEljTnBkdnpGeWhQcG5BWkotRnRXQ1cwTlZpbXlDQzRQNDRQOGgtMHdLbjVTMFJhZmhRRFhlLTJtMjJCcVRkR21JQzU3RVBtcGdlQnM?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 06:55:05 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手卖出3.28万股，成交价$349.6，涉资1.147千万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UM2dCUjRBVjdaYmd6QlBRb1A0SlV4Vkd0OGIyWVJ1OG5fX0dwWjhwVmtDZTdodU1ZNl8yV1I4QlZrUU9XU0hiOVd3bHJiNVk5M2hINUU3X0h6eE5wUjhxXzdxcVJNWlF3Y2RTMzBKWEdJZ0E?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:16:28 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入1.56万股，成交价$349.8，涉资545.688万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55LVRmQmZweGdpQjB1SmdyRkFRR0pBZFFlcUJWNUhYazlELU4wYk1QbWxVOWdVdmJfbHU1RTY2S1dxLUVZaVZXaXc0NTZta25LdVZEV0NPMEdRM3JnNThLYUdBb1hhbThYYmhRREFnV0R0MFE?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 05:56:34 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
         {
           "title": "腾讯控股(00700)出现大手卖出2.21万股，成交价$351.2，涉资776.152万 - AASTOCKS.com",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VOVN2ZXJzZEVaRHJMVzNaVmllQVd5dTJDS28xUmRHdmtaUnhSYmx3N3pKOFdCMFJfejBkWThPQWE1M2tackdNWVZzTGVWWmpqd3JMRU1VT1VVY3ZyQncyUGZtQzQtaDJ0TEl3dEVqVl9xUQ?oc=5",
@@ -550,17 +751,38 @@
           "l1": []
         },
         {
-          "title": "中国企业品牌成长力报告发布：小米、腾讯、海尔智家位居前三 - 东方财富",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZdFRXTVN3dFA2R0RDR01iU1RnQjBHdExENENsdEpzc0t4Szdod3RRdVN5bS1NYkhXS3FMNkdlRGoxemM0WGhOWGhrbUE1aGs5R3A2N2FXY1d5Tk40MGRndEMzMmlVUQ?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 02:46:45 GMT",
-          "source": "东方财富",
+          "title": "腾讯控股(00700)出现大手卖出1.61万股，成交价$351.4，涉资565.754万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HTWhCRzViUVJ1QmtGVnJQMTVCSDBGM2JnazR1VWY4cUtEY2ZrQ2NaTTlKUUJWbWhacTBNcnFYdHJqX2xJTUktWGpwVi1idWJRcTB3bk9NdDhQenRidUE3ZWV4NkVqdmxUVnVXd01MVThvUQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 03:01:54 GMT",
+          "source": "AASTOCKS.com",
           "l1": []
         },
         {
-          "title": "港股互联网、传媒企业密集回购 多家公司股价企稳 - 21财经",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORnZ3YndwZFlBRG5zam0ycDlnWmlVVTh3cmIxWHJyVW1TdEFnSkFGbkVOa29jNkwybV9JZ3V2a1ZmbVVMUDZuUDlNcFZfaDk1VmZTck5ha3h1c2RGUmwyS0tEQWdkUEVvWEpBWkk3RE80Nm9sYjhSVkZnLU5SNjE1WTJwSHFNbHh1b3doWg?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 23:37:37 GMT",
-          "source": "21财经",
+          "title": "新京报品牌研究院发布《中国企业品牌成长力报告（2026）》 小米腾讯海尔智家领跑品牌成长力榜 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenk4SGpjckFPWXE0Yy0yQUctTl9Lc2dkcjctWkNEUGxEc0dfTktNdVRjUHRidFVHZlBVdHlpODEwOS1JU3ZRWTNhbmMtbFRTRHc3Qm1MRENrczRXMllPUi15Wk41U0FGRTBHc0VUR3hoaHVVM2kwMkxEVlMyeldFaThmYWUyN2MwQWtvcA?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 17:25:07 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "腾讯控股(00700)出现大手买入3.56万股，成交价$349.2，涉资1.243千万 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNDhHcFFtd2dsVzA0aHpvNnNWdmVaU3U3S3hibE12Qkl1TmNYUG5aSG5sQzFjd2UwRkRwd3NzRGJjdWRDVERKdnZUX3pzSW5kcTdRclF4QXN5Q3FsOFEzWXhHcjVTbDFHZmFSWnB0dV9aU2dEZGNnZk5tZmRfeG9udFFIaG5Mdw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:39:00 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "腾讯不需要下一个微信 - 风闻",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNOW0ydnRObVJISmsyTEktaXZBZzQ5SDV2OE1xeVZOcnFCS3lZY053RmlRSE8zMTFVSFNaNnZyMFY0UFBHdU9xYWZMVFBZMjZtMFhCMnJDMmdrM09oTV9qSkpuWnEwbTN1TV9SU0Q0dXoxcW1q?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:57:16 GMT",
+          "source": "风闻",
+          "l1": []
+        },
+        {
+          "title": "南向资金追踪｜净卖出超24亿港元 减持药明生物和腾讯加仓多只内银股 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjRBQlJvYmxmb01raGZfSmhwbzFKVmdNcFp3VUQxQkxSUnpyYUVIaWpCX3BRcUVsSFZneWZubzVtT2Y0MjdNYkpPQXFVb1lZTnZSNEx5WnJMVmFKVXhPbzFDY3JiZEUtVkJQOFVpS0FLenNnbzAxOTBrS3o2Um14ck1tYnVtNklM?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 12:08:59 GMT",
+          "source": "搜狐网",
           "l1": []
         },
         {
@@ -571,17 +793,31 @@
           "l1": []
         },
         {
-          "title": "腾讯WorkBuddy：近百家金融机构上线WorkBuddy - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XT0Nqa00zd2taOE50Mlg4Vm5QQWQxTmEtd2xoTm1KVVpDME9qYnJsWUR2WE9EX2tucXRKU3BfVFVnN21LLUtiN2J6dw?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 07:53:59 GMT",
+          "title": "大行评级丨高盛：关注网游新作及2027年初叙事转变，对腾讯、哔哩哔哩等评级“买入” - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SQjBaWFRZQmgyODFjZlg5d1hYbmo5bXZ6X0dNdDRMLTF6T2pJQkktTXQ1ZlhGYnBiS3pXbC15YjFfaG9RaTJCcllQdkdYN2FZUTBpVEpGZnJsTmZ2bEdqZWxiYUlqQ1dMU3c?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 03:15:06 GMT",
+          "source": "TradingView",
+          "l1": []
+        },
+        {
+          "title": "腾讯个人AI助手“小元”上架应用商店 - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlUURNaDdFLTZLUWM0REh6T1JqTURXWEJZT0xwUE5uMTZaSmlxTUR0QjUxaTFpSmVyblJfT1dHWmlVcGtRNXdsWFE4RQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:36:05 GMT",
           "source": "新浪网",
           "l1": []
         },
         {
-          "title": "腾讯控股午后现大手买入3.51万股 涉资1235万港元 - 腾讯新闻",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oOU9DZUE5MWMtS3FwOEJpc3BsYi14aUdHTlBBLS1OSEFBSWQ3WHd6VWVmV2ZnUFZqS3V2QmtSWVRES0RVV3hhMmp6ZHVaTUJFMlMzYWJB?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:24:19 GMT",
-          "source": "腾讯新闻",
+          "title": "沙特王子減持阿里、騰訊等12家企業股份 - 大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrQmVPOGN5VVVzZ3BRZGx1dC0tdFd4N1B0RnZQZmIzcktCQ3V4RUlULUxRc3Z2eVZFa0RiNEhpTzl4Qllrb1JrS2tsb2ZTb1BjTnpfVDhMVERZRG0tSFhyZXRR0gFnQVVfeXFMTmt3ZkZWeE9waEtBT3MzXy1XaTJDaUd0SnZYV2E0b2lLX091SEZDUjU4VkFlZ3NOUmJqaC1XZFlyeDllRUE2TzlVSFc4UzlZMUd4TmtSU2hRbERzTmRENFUxNkFxNWZPRQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 16:26:00 GMT",
+          "source": "大紀元",
+          "l1": []
+        },
+        {
+          "title": "腾讯WorkBuddy：近百家金融机构上线WorkBuddy - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XT0Nqa00zd2taOE50Mlg4Vm5QQWQxTmEtd2xoTm1KVVpDME9qYnJsWUR2WE9EX2tucXRKU3BfVFVnN21LLUtiN2J6dw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:53:59 GMT",
+          "source": "新浪网",
           "l1": []
         },
         {
@@ -592,87 +828,59 @@
           "l1": []
         },
         {
-          "title": "科技互联网品牌成长力观察：AI专利优势明显，盈利增长面临考验 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFFHWTRiYjZEZFB5dTNNR2tKQVBxZHFGcDNUZFdPSUFYdXlOeHhma19idFc2OW9wMEswaVNSZl82Y0h0dFJKVXJaemg1eUN0ZWxkdjhEaS1VVEplNW51UTFHRlAtSDFsM3R3bEpSZDdvNk5ZMHhGbG4yUGZPcTNmNUVyYVRGUS1n?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 02:44:13 GMT",
-          "source": "搜狐网",
-          "l1": []
-        },
-        {
-          "title": "「中东股神」旗下沙特王国控股减持腾讯(00700.HK)、阿里(09988.HK)及Meta(META.US)等 套现逾20.7亿美元 - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWxKZjlxa0l1eHVQTmxqWVZTZzJKVmx1WkpLekVMa0R1Z0Nwby1QZHl4cEtXZE44YkxfM2EzcnlkemN4YlB3cVhfeWU1VG03Rm5ZdmlDUmZnQmNGeDF0VTBqQ3BlTG1YaEZYMll5VGNET2xQSU9xWTNlbFh0SERwOUlMRzVfUWdOU3dv?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 08:24:00 GMT",
-          "source": "AASTOCKS.com",
-          "l1": []
-        },
-        {
-          "title": "大行评级丨高盛：关注网游新作及2027年初叙事转变，对腾讯、哔哩哔哩等评级“买入” - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uYnVpbDVjUDZsTktrM0dXR09Nbzc0RGJnMThMcDZVTUhVbVBaeURxTDJfTG81ZWREem51aGEtYURTenBhNGlkMGw5V3hOalFqa2lfcEFySFB2V1Y2Z0N3R0ZIOGxMWF9SQU5Z?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 03:15:00 GMT",
-          "source": "TradingView",
-          "l1": []
-        },
-        {
-          "title": "南向资金净卖出4.03亿港元 小米集团获净买入6.89亿港元 - 观点网",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yVlZDdmU2UEdXN2RsbHFlNElOS2dILThLQ0lMWFd6MmNtdnpUbWEwdS1nd3lMdFVSUUNJYlJVeEtvem42V3NCQUpHM25oeExhSWhTb1QwOFlQTzdVVDhBT3l3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:46:09 GMT",
-          "source": "观点网",
-          "l1": []
-        },
-        {
-          "title": "腾讯控股-R (80700)讨论区- 股票评论- 股吧交流社区 - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JWUVSVmpmQnRtX1NEakZIUmtOYWp0ZTlzM0Q4bHoxU0k2SVlMYWJhWXZZdHhZaURlRUxfdlJhR3hKTzB3Q1BCRzQycWtlSWhXTzQ5dzVodFdZMHhJSElyNDRR?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 17:32:37 GMT",
-          "source": "Moomoo",
-          "l1": []
-        },
-        {
-          "title": "智通港股通活跃成交|12月28日 - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1waWR4N2o0QnhkajJSYWpzajdUejgzZE5EY0dtZ3g5OUJHYms4aUxkRjlyS0ZISXRVWm1zUmNzckViN1lYbHowaEhkdFY?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:00:01 GMT",
-          "source": "凤凰网",
-          "l1": []
-        },
-        {
-          "title": "“中东巴菲特”旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、Uber等 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnB5UGo4eUxUdlVOdzE1OFdqZkZ5UnlQQ1REWU0zU2MteGRiOGJCSW5IS1BQeVphVFNqek95bVQxcndEYVNHdnZlemJ6eFVoTTVSV2tBRjI4amhkak1ZSEJGTWxRb3o4OEhYRmRFMTNUalJySHQ3c1dJLUV0VHRpYTFaX3R2WHRz?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 05:36:10 GMT",
-          "source": "搜狐网",
-          "l1": []
-        },
-        {
-          "title": "$腾讯控股 (00700.HK)$ - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTG5na0IwOUtpdGp1cXhDeWlrUkRlM3BQUXE0aDVOcnRKMzJWQlluaGhsemNhb3Z2Sjd4MTAtUGljendHRXM1ZHFTTzQxTkM2Y1Naa3JYcWZuUGs0SXNzLVdpUXgtYmlNQ3k0UFpOOHdkR0VuX0xGV2V4RERqellzZA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:59:25 GMT",
-          "source": "Moomoo",
-          "l1": []
-        },
-        {
-          "title": "腾讯(00700.HK)推WorkBuddy Code小程序 - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkZDc2dkSWRaTVJsb2UxSWpvZHJyU2Ntd2pKanVLYjJXZGpPdzQtU3RVM01pdjlTYWd2YTlFMWExQjZZMXZSR0V3djNzWUZyX2tKWng1NHBnem95TkhEb2NkY0hzUW42ako0N2ZWVTF2LVNhOEZtZktpa1hpbE5HRjZn?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:55:00 GMT",
-          "source": "AASTOCKS.com",
-          "l1": []
-        },
-        {
-          "title": "王者荣耀适配iPhoneduo - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkSjk0WHpaeDFJQ3Njd1loNzAtX1U0NVdwWFg1QTNCZWU5WFZtT3NNUzRNeGN3OFhSUHJXLUxncHMtUnV5YkkwWFRpNA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 12:57:25 GMT",
+          "title": "腾讯云与三未信安签署战略合作协议，共同推进抗量子密码服务 - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5td2xWNzNYeHlFc213ZzBlWHBSV2t1Qlo1Z3VDNmV0M2hTWDBqTUFQUWhqV3pBQWpBMTBqcmJLNTVQN3VHVmxhd1pjYw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:52:25 GMT",
           "source": "新浪网",
           "l1": []
         },
         {
+          "title": "腾讯：近百家金融机构接入WorkBuddy，单应用最高调用超6200万次 - 富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3k0bnduTDMxMS16TVg5RUJucE5PU2kxeE05Z2szVWM5YTlzUVJvN2VPc1pFLWJXbDhMUjhiT3M1TUJQNllaOVBIM0I0Ujd3U0k1TUF6ZzRpVDF0eGQ1VnFFellCRWFsWkx2UE02N2NyTTRHMXd0UlZJbjJ6Z2EyZGUwOVlQOWxzSHZfYUdMNE9xWTljS2lYeEtvS0FtTkI5Z252VmZrbFBxQ2ZLLTh1aGEyTjN2QQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:48:32 GMT",
+          "source": "富途牛牛",
+          "l1": []
+        },
+        {
+          "title": "年度盘点｜北水年内净买港股超4500亿港元：腾讯登顶、阿里垫底、AI新秀上位 - 富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlBmeTZfclI0VG9rQUtPWEtrcWVYMTdsdjVBQ3c1aFRvdnBtRVZOdmtEaWZDTFZmdFJuM3VZWW5PZjFjenpnTWllSWQyYWMydVB2djcwdXRKQi1pblhMdmJwaEdpeElFTFp6YWhVbGd6Mm1ydVNDU1ZrdFlDclRaSzVvcnpYN2QyRVRaRm81YkhRaURWNm9ocEh6OFBZdmliREhqeEVBZEF2Zw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 06:34:00 GMT",
+          "source": "富途牛牛",
+          "l1": []
+        },
+        {
+          "title": "AI大模型周报：蚂蚁灵波完成60亿元A轮融资；网传腾讯“陆军”发起混元论文打假；金蝶、用友等ERP银企直连通道遭AI攻击；腾讯优图研究员倪辉宣布离职…_科技_i黑马 - iheima",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qOWtaQzA3Q2FTQUEtaE96MVR6ZDJ6UEN6bG1SWUs1NzlQNlZCX19kWjJ2SUpGS0REdlhVaG5UUEVLdS1nRVUwOHBVa09kYWtDZEs4?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:17:00 GMT",
+          "source": "iheima",
+          "l1": []
+        },
+        {
+          "title": "“中东巴菲特”旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、Uber等 - 富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm42NFlYMFNCZmpjZVpVVmRub21tekZpbEV3cnQ2OFVaaGd6aUJrYW50cHZFZ3hQcEVuMHhacWFHSTFTTVRvYW1panZ5XzZSbVRtVnBqTTIwUWFrQVNQUmF0VGhPa2FONnVHTkVKWWRFbDB3OHliZ1FQX196U3dBNFVMTTlfeC1DbGxtOWJ2Q0lCSm9rTE9WaVQ1Y1lnUQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 05:36:10 GMT",
+          "source": "富途牛牛",
+          "l1": []
+        },
+        {
+          "title": "「中东股神」旗下沙特王国控股减持腾讯(00700.HK)、阿里(09988.HK)及Meta(META.US)等套现逾20.7亿美元 - 富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVkgzblE1bWxYSEtPUS10RzgtNzVlSFA2NGUwV05sM2o4VEZWYkk4dS1xNmZWZ3VNQUx6OU5SaGNneFhNS1RYc3lXS3ZCZ1RRUUR4Y1J2Y24xQVhDUVZ4RW0wZVV0X0dFWExkZWl2V1pJY0xWU1JBZTE2cTFmU1hOMkZMcmtqaE5uejZKZTZkWU9NZU9pSHNuRXI5cm1taGphRl8td2FIclM?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:47:47 GMT",
+          "source": "富途牛牛",
+          "l1": []
+        },
+        {
           "title": "美国管制催出中国国产替代潮 腾讯已砸3.22亿美元买燧原AI芯片 - DIGITIMES",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzlSR3FSNG9BWUZGZlcyWVVLYXdyUDd2RVdOVmszUzJ0dGJqRTlTMzFNX3p6cU4xZnM2U01La0sxNl83bTczWG90ZTFDS1lON3c5SHZEUGZhNFhBUVF0dThfOG10TG1ZUi1JNzdnUVY5LWtJVG82U28zQ1pHUkFoNUg1Y1RiVlhXTHd2ZXNlOF9BM09USVc1cm43RGlCQTQtbm9FSjlQWWJlU3pWRDVMTw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGg3TVJVNWlIT2R4YzJETlVETHRYNTItNWRIOUhyQXg4OVgzMGdXUEgybnRUQjlBR3lFRldGRTM1M0VNeWFnNEY5bjRXU29ic0ZFSUV0MjFwUk5qak11c0JiTHRoU3hYY2tiVTYyY0NGdldfak01cXNDcUtiTVRReFJYWk1TOTRIWDVoaTdOVjZXNDNtUHVNb1Y0SQ?oc=5",
           "pubDate": "Tue, 29 Dec 2026 03:38:00 GMT",
           "source": "DIGITIMES",
           "l1": []
         },
         {
-          "title": "腾讯（TCTZF.US）12月28日收盘报44.85美元/股 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObDF1S1BZX2sxOThLd2czaE1UdTRwbGhZNVl0NjFNZk5MYTkzWmQzTGJiejZxNGZJQ2JKZ2lTdER0d1M3WlNJVFZPWlktekVXcFVBM1pXbElDT1U1S2dRSmJ0eTN0UU1RVTZSbUVaRzlBbl9lSnFydzZBb3NJQThWMkswRDJGWTFxSG95MQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 22:02:01 GMT",
-          "source": "搜狐网",
+          "title": "Kingdom Holding Company reduced its stakes in 12 companies, including Tencent (00700), realizing approximately USD 2.071 billion. - 富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDRuN0F4My1CdndVTmxPZkcxY1dRZTRWd04tOWVYY1ZPdFIxUnZkaWFmb2FNcDBBaDR5eFRZLWNTRFUzWUktV19yQlBaZVc5b05YUnhGemJ3dmtJUUNqRVNMaGd3M1FVbDVlb2hyWXdqcjV2X09PNVRQSXAtTHZqZXRoUHAxV1owMzBObUo2S3d0MWlZSVlPWk5PYXZMRFZKaXdJNzNfR0FydmxJTjYyXw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:07:05 GMT",
+          "source": "富途牛牛",
           "l1": []
         },
         {
@@ -683,20 +891,6 @@
           "l1": []
         },
         {
-          "title": "北水净买入小米集团超6亿港元，加仓腾讯控股近3亿港元；净卖出智谱、阿里巴巴均近6亿港元 - 富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SSk1GUE02dzh1QnRhWjZFS0VlNEtYc3RhNlNzZ3pUSkYyZjBreFBicWsxU1pQSkZFTzNUVzVHUXlWM1BVMEJsY3ZOVXNIaWZu?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:34:00 GMT",
-          "source": "富途牛牛",
-          "l1": []
-        },
-        {
-          "title": "腾讯云：原腾讯云智能体开发平台的youtu-mllm模型，因模型升级迭代，将于北京时间20 - 富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRlJVZHJWQi1EdC1aYVJsTXFxeDR3alQ0bFVpYndhVmJ0Tm9fcHo4aVdHeDFMNC1xVlBJeDZGUzZKblNmLVkzWVN1VDFmQjJMMkM2QnRSWWFhNDdERzR3c0NzSTAyX2E5dFluWm9YSlphNkNaaXNKZXd6TnlUdWNTSXEtN25Ud3BIaXBnOGprcy1pajlqMzF2eVNyUXpRZk5GY3pB?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:31:49 GMT",
-          "source": "富途牛牛",
-          "l1": []
-        },
-        {
           "title": "「中东股神」兼沙特王子沽股套20亿美元 包括阿里、腾讯、Meta及Uber等股份 - 星島頭條",
           "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxONVFCY1F4cVBuVE9mS0NYVi00ZjJPSFRkR0MyMnhEdDJBT0JVYUR4amxCZFdZSjlhUWFoYlAzZ1RnWUVLemZueDQ0MzdnSF9FM2ZpODhqbUlnQ0NDSzFXRGd4d1NqZ1N3QTV6QjBfOGlFaGg4T0t1Y0VPMkUwbGppSklrUXZzSngtNlB5NWsyRFVGSTNFdV8taWxvRTJVbXgxTlFfOFh2enFyRTh5SHhGRTFGM1VINUNEelJ4enFWYkU0ZEUxVVR1WGZXanhZRUNiZFQybU1YdVdISkg4QjBPT1hTeTR1dDE3clUtcHV1U0JuN0lrSXJwdFI5NGJSWmR1Nmx3TGpjOHV5Y2hZWFdIYTV6VnhOc3RsQlNHRmlMTnplUUNWRmtMRHJIb2dmRWtZbGZUbG4xQTVERk8xLXFaX1RGRHNEbGF6dlZNTnkxYnJJZ0R0RjJDM1NOVldHTkFYUy1NZy15WkN2Z2JLd1dIU2R4dTlUamx3X2JhUk8zeTRJRXBOVEhIV0FGRnc3Tm1KVWVqTy1Qci1zT2FXMGJ1bnNR?oc=5",
           "pubDate": "Tue, 29 Dec 2026 07:00:03 GMT",
@@ -704,277 +898,512 @@
           "l1": []
         },
         {
-          "title": "南向资金追踪｜净卖出超4亿港元 抛售智谱及阿里回流小米集团 - 财联社",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE44YmdXanI0cm5nWm5ZRVcwSG9FQXpMN1dpSHJZX3B3YkduODZSdHNIV1ZGMUVCRExpOVJQdzVodFZSNHBQMjczRA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 12:08:00 GMT",
-          "source": "财联社",
-          "l1": []
-        },
-        {
-          "title": "【券商聚焦】长江证券：维持传媒互联网看好评级聚焦AI商业化_滚动新闻_财经 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jSlFhTXpuR1N0MHM5UjRFdm45VjFfY0diMWNpdV9Nc2JzcWoyZWVhNF9GbWNwbWt5RHlhU2lMYnp0V3piUU9lNDRmcUNRU0pNS1NkVnBHcHBZZVdvc3VuWA?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 06:14:43 GMT",
+          "title": "12月29日港股互联网ETF华宝基金份额减少1.57亿份，重仓股阿里巴巴-W、腾讯控股、百度集团-W - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSMUxqTkp4eko3T1BhTFJCMTk5SU9NODNwRFhyVUEtaTM3b1EwaXdCUjdqWnJOdkNqcGZ6alRxSkdFUHRkSEV2eUtXZ3dHU2NJeF94elBVYlBXS3N6Y0w1QTBn?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:46:07 GMT",
           "source": "证券之星",
           "l1": []
         },
         {
-          "title": "港股互联网、传媒板块掀集中回购潮，多家公司股价企稳反弹 - 36Kr",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwQ1JVbWpfSzU3OGgwbHJKamVSNmVlb2hPVTRDeWdPNXgyTGlGWUFOaHhyWFRVWDFLZ05pMVVvUDY1TC1Sb000Z1J3SjhQVi1mQWxMaDE3MnBmQ3dSTFE?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 23:59:16 GMT",
-          "source": "36Kr",
-          "l1": []
-        },
-        {
-          "title": "港股高开152点创年内高后跌94点北水净吸资10.3亿港元_公司新闻_财经 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xMHlGeHdvdXhKUUN5bmdvSVdSNzVQNkdLVHloT1hvcWtXOEJYM3BYRzEwR19LUXZPYjNvZFhCYUJ1aW5rV2hOQjZnYnlOWWtZSlhXY0dpVVJaX214djVKZg?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:04:00 GMT",
+          "title": "12月29日恒生中国企业ETF平安基金份额减少100万份，重仓股阿里巴巴-W、建设银行、腾讯控股 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11UnFQTGxvN1pTVDg4a3JUcmJPZThJdFRGMjJ1NHBoa1RBZ1pSXzcwdVdVQS1Lb0xaemNtUWVsZnhKZHNVRHkxc2NGNlNjem9qV25mb1JmallDN1g3VFZFd1d3?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:43:44 GMT",
           "source": "证券之星",
           "l1": []
         },
         {
-          "title": "快手年内回购金额位列港股市场第五，股东回报超67亿港元 港美股资讯 - 华盛通",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HOEljOTh5N2traVJwTENCWG5VSzR3WDFRSlhjYUwtZEVtSTZhR19sQTJDU3VibWgwR1hOTFVmeGFETEZCR2xBYTFBN19jbHV3OTZYd3ZiWm1IMWtQUU9vOEZB?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:30:00 GMT",
-          "source": "华盛通",
+          "title": "12月29日恒生中国企业ETF南方基金份额减少250万份，重仓股阿里巴巴-W、建设银行、腾讯控股 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NY1g5RGNEeVZPajRVUU41YWpWekw2WjlaeW5iZGJ1RHBaZHBUdDQwZnFWcVd3WXVXSV9xdmxKbV9BQmFILVpNejFreVRGNktic2d1T1g2X0J1cHA1TjBWMlRR?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:43:40 GMT",
+          "source": "证券之星",
           "l1": []
         },
         {
-          "title": "突然变脸，小米、百度、阿里掉头下坠，港股互联网ETF华宝（513770）标的指数跌超3%，原因找到 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGJSeDZ6UVJSRmJzY0Ffc05LV0lCdTJXaDFzLVVyclpSVTAwSkdYNml0SndhN0x3cnJKc0o0eXoydjVTLVRzVjl5X3p5Mm40RHBPSjBiVFkwRlJWWlZmdkRjSjN1TTV1V2c2Qm13Q2N0cDM3bmtlbURUU1NlUUdFbzRjX2tyejZYTlJEVQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:00:54 GMT",
-          "source": "搜狐网",
+          "title": "12月29日恒生科技ETF华安基金份额减少300万份，重仓股网易、腾讯控股、阿里巴巴-W_基金提醒_雷达 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TV0k3bFF4RW1MYThIZGRmblR0cGQxQlpYQ2NlMWM5VzhlYmFwTWstWW5aLTRVcl9kZVdndGIwel9peGZrTF82WmZwZ0hhMEwzVXRLbjFseC1IdUxMdFVsZ1hn?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:46:02 GMT",
+          "source": "证券之星",
           "l1": []
         },
         {
-          "title": "《大行》高盛：中国网游2026年收官偏软关注管线新作及2027年初叙事转变财经新闻Financial News - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQTAxYjJVZ2MtX1lIQzBRdlZ1MkpSRVNVR3BqNHlvU3NoRG51b3diTmtrVkxKRk16enFnQThCTGlMdDFUTmpwWTJRSE1RT2FtajM0WW53U1NoekRSbGZ4MC11WmZjVERibmpndjJGLUhydFU1ZnNucHFmZTVEWlg2b01oUFlOOVIwb1U3NXJ4TnhtQQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:12:00 GMT",
+          "title": "「中东股神」旗下沙特王国控股减持腾讯(00700.HK)、阿里(09988.HK)及Meta(META.US)等 套现逾20.7亿美元 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjZWbGpNaUVBdTJETXdaeFkzYUdrYjU4MFRSSWp6c0FZZmNnVEZmRmN5RWlxNHZaZmNOZlYwZTVSQlNaQ0FmQmoybmxVUTA5YmwtaDlNZE9adU5EcUdyUWhKSlcxRGNwdkU0OURlRUxZU3VVR2lNNU84elk5YzFSbnhnekJvdw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:24:00 GMT",
           "source": "AASTOCKS.com",
           "l1": []
         },
         {
-          "title": "港股美国预托证券与本港收市比较 造价普遍较高 - TVB",
-          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxObzZtb21GdXVfNGlzY2lEUld6cUswUUVYbVpHOGJzVmJFN2JSUTROMWdSMkFuU01sSkFjd1R6S2p2VGdZSzY4bzFOeUEwbUpSa01MR0FHeXlFZm9ZUDVUREZNZ19mazluOE43MGk3c1JwcTM4X0xnX1pCdERNYWhzSlNGS2wwRnF4eWNDWGthdzRVd2tCaUY4TjNLOEVMc3RVNmlXNWdYSGJhS3RxSkZraExBRlhkUVJFOUZrUU1zalc2VDZjN3pybl9YU3BjcXd4YVM1WVNjRk9OWEFOa2Q1UVlGbHFNUG5BbENCendXY2FHRXE0YXRidTY1SXpkWU5KNlpiSmZCZGc0VjRtLUJveFVOYnJ2a1VMN2ozcVZ0M1VCTWNpTktlZDlJeS1NUXhBRWtVZzNoNUlKcUlMLVZSLVFIbw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 22:16:00 GMT",
-          "source": "TVB",
+          "title": "创梦天地（01119.HK）股东特别大会通过两项2027年框架协议-证券之星 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5QWtxOHBPZlBwUVV0Ql8xLUliUUtuRUtQMklqc2ZVbUhGS19RSjl2bjFkRUZLaHBKQ1NhbTJ6RlVLWGFxTllwSlNBaTZ2UEdIcjNBd0RJNF83dllsR1E?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:33:40 GMT",
+          "source": "证券之星",
           "l1": []
         },
         {
-          "title": "恒指回升科技、金融股普遍做好｜即时新闻｜产经｜on.cc东网 - on.cc東網",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGVEVVZBLTRiVUxNbmNGaGpUaXZZbUtSVE9uNWhMNnFJb3V0d3J2b0FsNTZQZ3BkTF9SZDgwTHBzTExwM2JQSkZocUhzUFEwclRxM2Q1bGxZaGN2VWpodlU2RW42cTFOUzljN0tqYVlTNEZMb2xDc2V4eUI1bTdETloxR3pYLXJmbTFhb0xOODNSVjg?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:47:37 GMT",
-          "source": "on.cc東網",
+          "title": "又一家咖啡品牌易主！方源资本确认控股M Stand，年内PE频频扫货咖啡赛道 - 财联社电报",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YU0FxYUtCR0FUTG1aWGd5Z0x5aG9FU0pZamlGbWtpYUxiNDY1SHBIZkdYLVdQNDR5bXE5d3lEODVoQmRDcWc?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 01:28:27 GMT",
+          "source": "财联社电报",
           "l1": []
         },
         {
-          "title": "nba直播腾讯体育免费_在线直播观看_蜘蛛直播网_蜘蛛直播网 - 梅花网",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBySWtCVk5xVlpUa29uNl9xQlFyNkF1Zk5xWV82WWFHeDB1TVV4X3R0TkVIQUQ4OG1tenktX2dwNktUMDVwd3kwU240NEplU2pNa21BcjlaRjN2dFlHemFsWlRFR3p5NWc?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 19:46:30 GMT",
+          "title": "2027了，AI购物的风吹到了哪里？ - CBNData-第一财经商业数据中心",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OOWNLWkxlNFNqVENwb2tMRklfRjRveHhiY282M3FLb0VSdzFrTl9mTElQMUg1STFWaTAyTW5oRFNOcXNqTjRQeXVkRnIwUm1COGthXw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 01:59:40 GMT",
+          "source": "CBNData-第一财经商业数据中心",
+          "l1": []
+        },
+        {
+          "title": "2026年红果迎越来越多竞争对手，算盘各有不同 - 蓝鲸财经",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvb3gxVzh6a1pVcktROXFhTGhMSTNycjk0ZGp1eVNEUHFQLTBaNTI1SlQyNXQwcGhlMUg2WG9Rb2xJTk5FOGludW1KY1FaRXM4Qnkxa0Jfa2kwOVU?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 12:12:00 GMT",
+          "source": "蓝鲸财经",
+          "l1": []
+        },
+        {
+          "title": "广西一男子参加丧事伤人致死潜逃，当地悬赏10万元征集线索，村干部：四五百人上山搜捕 - QQ News",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15TnBaXzhUVDhqUjhLSEZnNmgtOUM3N2hSZFdHa2RvOUhwODhkUVNLb3lBa3ZBYnQwbVdjbjlBZUY3NUcyc0pEUDNsZkJOSmxPX0NLdjR3?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:43:49 GMT",
+          "source": "QQ News",
+          "l1": []
+        },
+        {
+          "title": "腾讯视频2027年3档AI综艺布局 AI内容赛道从短剧延伸至长综艺 - eu.36kr.com",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Lb2NrMkJSajV3b2Y1YjRSeWFGcUh4cWVDLTZxOE9mQmpUcE90eUVYX2NzekdmcmVsZmMtb3EteUNqd21HZmxkMkVRcVhCZjltQW1v?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:21:00 GMT",
+          "source": "eu.36kr.com",
+          "l1": []
+        },
+        {
+          "title": "元宝失利后，腾讯又推AI助手“小元”，大厂抢入口，用户却累了…… - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjB3OGhBbF9mY2JmZjEwcUNCUlBEemdZbVVGd0kxSjhFd1h3VXNmWXlnSXo4dDNmV3VJNWJWN2s1Z1lOT05WRktpSXV4NzRMcXRCbzV4dVNxRXIyLVdrXzZyTWJXNmtXbkpzamp6alkyZHN3MjVTQkR2R1ViU3Vtb0JsYXQyX3Z2?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 15:46:16 GMT",
+          "source": "搜狐网",
+          "l1": [
+            {
+              "id": "TC-3",
+              "text": "微信 DAU 同比 −5% 且视频号+小程序使用时长份额连续 4 季度下滑（AI 原生入口替代）",
+              "keywords": [
+                "AI 入口"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "47岁谭秦东去世，鸿茅药酒现在怎么样了？ - 腾讯新闻",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSUGk1VEtPSGlIeVhESHVxTDVvdF9XT1Y2VlNPcExFay02Q1lmR0h6VHpqY1gwdkg0b2pNckxrLWJ4TFB4UURaQTRTNFgxTHlkei1VT3dn?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 23:50:31 GMT",
+          "source": "腾讯新闻",
+          "l1": []
+        },
+        {
+          "title": "SKYAI最大持有地址和另一钱包转入1.265亿枚SKYAI，价值445万美元，随后代币下跌24% - QQ News",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BZF9LRG1BdWRsRWJ2T3ZsRmVKZEdaa2Y2c1NWNUI2TS1lSDlOOVNYQ040c0NYZUtjeWtVOEFaRWViWmI3Uy1XeHBqM0RiM292ZUFEcEFR?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:34:12 GMT",
+          "source": "QQ News",
+          "l1": []
+        },
+        {
+          "title": "谭秦东医生走了，鸿茅药酒还好吗 - 腾讯新闻",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ci1ZLTR3bjFDZXVpVTJfcG9JajZ6VDFGaEJZYmVsY2EwbGFSRmZXNmRsVlpVb0oteUdIZmNldlFRYWViVGhUU1ZfY0RTLUdIM05GdlpB?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:50:15 GMT",
+          "source": "腾讯新闻",
+          "l1": []
+        },
+        {
+          "title": "恒指半日涨0.98% - QQ News",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42NzdVVkdvaWFjdlRBRnVBbDEtdW5HVWZKSVFsMFhvVl9ZNHJOZUlzeUJuRDFzaFdtS2hoUmRhdHYwQ1VvS0thY3RLcE5YTFFoM0d0eGdB?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 04:26:12 GMT",
+          "source": "QQ News",
+          "l1": []
+        },
+        {
+          "title": "大厂没有睡意：揭秘互联网巨头深夜仍在狂飙的底层逻辑 - eu.36kr.com",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wTTlwMzNTUTZpdm5IaVd5TkUyT2lKZDA4cVNLSElsbDVSVnJPeWNxeE5MUUJJVlhNdDIxSVQ3X2laSVpjTzhyYVNmb3BEOXcwLUlB?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 16:11:00 GMT",
+          "source": "eu.36kr.com",
+          "l1": []
+        },
+        {
+          "title": "咪咕nba篮球直播免费下载无广告版本_手机端下载入口-飞速直播 - 梅花网",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83VmVpb0NUazI4MFlTTjBhUTFhR2liT1UzQWhDakFTVXBDTUZMYWFXX3pDZm1hN29WU3ZzXzNyT1IwazlBMlhqYjF3OXVPekhJdUhxeWhjZzEwbFdFdDBfQ0hjTzJQOVE?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:59:22 GMT",
           "source": "梅花网",
           "l1": []
         },
         {
-          "title": "古巴官媒证实美军袭击哈瓦那港 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxVVNBMkFsVDdwSXlGN3VlSUVlbGFBcjJTdWNkSTEwTkhrWnJmNTFQbkd3QzBjb2RSOGlWbWZlZGFlcjE4MzkzbFZUM3lGdll4UXVwcU5R?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:18:21 GMT",
-          "source": "QQ News",
+          "title": "2027第五届广州国际个人护理博览会邀请函 - 手机网易网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wRzB5UzcyVER3bW1MMW5HdjA0MV9mVDI4cFlyenRwYkdSUWRHc3hXX1Q5cjkzM2oxZVhyVVlIaVRBZGh2dkVLQ3BLOTFOcXlCTkkyMFp3NUdBc1lCcUpkMFVB?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 13:46:50 GMT",
+          "source": "手机网易网",
           "l1": []
         },
         {
-          "title": "鲸荣科技服务怎么样 - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tQXF1Y0JrMlFZa0tnM1ZJMlZGMS12cVduVy1zMDRFUFpPSDVoZDlQZHVLX1FULVlkZWo1OXhmcW9BTS01aWRVVzFuLXhIVTA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 08:03:57 GMT",
-          "source": "凤凰网",
+          "title": "欧洲杯直播_欧洲杯实时体育直播_欧洲杯无广告体育直播-2265安卓网 - 梅花网",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FYmxsVGhCMDdmZ1Y3N2pNSUlBOFhWNHVHczBaN3BFNWkzVDZ0U3p3RVlMLUR2NmFBRXVyQzRKdmRJNVFBd2gzdGx5MGlBZHQ2dUlPM2FMc1c1WC1LeDUwTmY5bWRDQ1k?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:02:22 GMT",
+          "source": "梅花网",
           "l1": []
         },
         {
-          "title": "海兴电力：预中标南方电网计量设备框架招标项目，合计金额约3.2亿元 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TeTFxZ0J1d1djMDFleGJFM3VTcnlRUTQtVkRYRUVFa3BWSEZTbEQ0el9IbVM5QWgtdDFkN045VzJTVFMtOFB4QjFlSl9odTZuVVVxc2Fn?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:33:10 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "新天科技：目前生产经营活动正常开展 基本面未发生重大不利变化 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSndoUGxfbEJKVGhBeXR4YXo1MHI5LXJXLUNuSDUxNXF0clVfcktTcmZmbl8za0RUdnZaUklKeGxndmFCWE9ZMHBGQWhiN3AzUm1GR0VR?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:28:22 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "中证500ETF嘉实成交额超60亿元 创历史最高纪录 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kOVBlWnU0eU14UXczZ3dZUi1BdmNxaGNvc2NTMWQ1Vjg2OW1pVWs1eUMxeFZ3STFHempEZmRUaVNaV01mZVQ5elZGZnd1V21BdlFnY2R3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:01:13 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "新华社快讯：特朗普称已摧毁哈瓦那港的军事设施和海军造船厂 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VdTlLT1l4UkZodF9YUkZ2cXBpVUVBeEk2aF81empIRHpYSkdCeXRHNTZPaHRIRDlLOXdhWWowemJRR2VORWVXZHZvdUNVY3Exc1VaY053?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:15:53 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "美国将长鑫存储从涉军企业名单移除 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ocnFGTjM3bEY4RlQyZlUtdmdCQWo3NFJONEl2Q0REVTZ1SGxJUGtfblZiVGNXNzRrdkxZRWV0ZnJRckwzX0ZKRFd1UjFPdVpWeWgzUll3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 23:16:09 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "15年后，比亚迪回应马斯克的嘲笑 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mejZoOVdtVlhnSU9uQXBLQnY5Z3hqNHRIRU9paF9MMnItMXN6aW5kSjlkekQtbGNfdktRSUxmalprZFQzeGtjeXhDQ0tiazY0dC1hNnB3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 05:32:49 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "娃哈哈老工厂巢湖工厂正式关停，多数员工签0.6N离职补偿， 娃哈哈又一座老工厂关停了，12月26日消息，一位生产主管证实，1999年投产的巢湖工厂12月24日关停，多数员工签署0.6N离职补偿协议，部分补偿款已到账，工厂今年8月更名巢湖宏胜饮料，仍生产AD钙奶 - 腾讯新闻",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4allMLXhkVF8tSi03d1ZoZXlzdVh0Um1XQ25wMHVtTVlHSGpubzlVQkNGdWMyazhWU1J0eHJNQmlaOGMxb2JYYnNfdmNObmxoajMwLW53?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:47:32 GMT",
-          "source": "腾讯新闻",
-          "l1": []
-        },
-        {
-          "title": "指挥官身亡，黎巴嫩真主党誓言：继续抗争 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PRU1nS2VybndzakJONVJ1UWNXVGxTZTJmQUVodkRYRmkzSGpNS21Gcmp1VlkzT3I1U05IV2hBOE9TLTd4NTdRbDJLS3JRbjFhTnprOF9n?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 05:33:38 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "港股长假期后复市 一度跌逾200点 - TVB",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXBlT1ctOUJYeWQ1aTU2cVlfVE1DUjdnSTVhN05UcGJpTFdRaTdpZzQwaG9FSjJlbkxpNHc2OTZleHltR0MyVENOODBFckNRU3RJZklQTlhRZ2JDd05YR2pGVFBBSy14TnZiSzVNdnFQcl8tdnN2SlljNkVla0oxRnRTMDM1dFUxUzRhWThpVmlBc1BVdURiRS1ROE8wWlp5cXp5ZnhyZTA2b0F3OXI1S2Z0b1pjdWpJT2RnenN4Q3pFLWJUZlA0dGh6bTV4Y2s1eXhySnJVX1BxZE5id3hLdnJjVE56bGc?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 05:17:00 GMT",
-          "source": "TVB",
-          "l1": []
-        },
-        {
-          "title": "腾讯股价预测：买方守住 348.63 港元支撑位，预计股价将盘整 - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEtJSmlPRmVxbEFzamp6QTZSdzAxWWNXalRLSloyb21KcE5ZUDdOM29wWTBobExGNDcwRXg3a3hMMUNtNTh1c1FNcHptc1FXSHhjOUZ1eE5vTTlfeVVHWGh1Qll1aVFwLVF3WmNaRXBNQ2tTdFVzRlkzbWRnYk5MOHRuWjVaaHpiUGUxN1dpMVVzZlExdTBYbA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:45:55 GMT",
+          "title": "腾讯股价上涨，超卖状况显示抛压可能正在减轻 - Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcU9ibno3S2U1VHc4bHNGQUNuNktTTDFpbEtiSmdES2YtY0ZoRDV5Y2JaSWFjUTlTZ3BJSnlzZFo5cDNNUmp5QzQzV2sxQlpEMm1WeXhQVWl4RTNMcm9kV05RLTgycDd3U0RTazI4czRpVUpmYmVjZXRSSVJCV0hrX3pLcDUxamNkNWwydjZ0ZUtSdDVvb3c?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 04:55:42 GMT",
           "source": "Traders Union",
           "l1": []
         },
         {
-          "title": "腾讯首款3D枪战手游《全民突击》今日11时正式停服，届时玩家将无法登录；该游戏已运营超11年 - ThePaper.cn",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBucXNxRnBoT3lPSU0zS2lJYm1lUk9jN1B6UFN4WXBaZGM0NHIzWnVwZ1lISFBLRnFLaXJSTUlucGdFWVFKdUxPakdCT0U1aGs2dlN4TlA2VW9yYXBBWnh5VA?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:32:00 GMT",
-          "source": "ThePaper.cn",
+          "title": "腾讯音乐的成本增长流向了有声书、周边和演出 - InterSpace Music Distribution",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObDVSN2pJMTNUelhNUktmTFpEcC1pR2E5bC1oeDJLa0tLdG54WDNQcDMyVkRHWWx5dEZhVWdQTVg1THlmUzE4TWEyYS1jRmx2M1R4TEZpZjAyRmppbzNNY2VER1UwTmVUdGxXSE1RazlqUnhUU1M4ZnBfX2gwbDMzM1ZFTV9qbUpMcFlUbFVidkYwSU1ZT1ByWEdVQ1dLRWJoOGgtVk14YUo3UVlpY3ZWQVNMTm1xZw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 03:53:10 GMT",
+          "source": "InterSpace Music Distribution",
           "l1": []
         },
         {
-          "title": "“羊了个羊” 开发公司成被执行人 - 京报网",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXJuSGE3UHBnS3Qzc2U4TFZBcmpQSjFPNmNWY3JMaEI5Nkp1T1NpaEJCZkVXeDVHSHBDN0xfVUNVYmoxOFRxTE0zR25IRkgzLVExVnZWdEhIRUVTcWFfQl9NNGpPYmhmQ3pJS0paWG9qUlZ1ZW9OSzFON0tRd1NTT0kzeVB3NnBPY2hEZW00cFhvYUk?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:37:00 GMT",
-          "source": "京报网",
+          "title": "中国股市恐创4年最差！阿里、腾讯跌逾4成 - VOCO News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42TXJ3Q3hidkFwUWdfbVVQSnd5Ti1WU1Q5eVBzWHBvZnFIYnRVSW9MaUt0ZDYzMTA5Wk9CSm0xVnhRSnVsX3RRQ0xtMU5ranFIV3k4S1ZKSU1OYUZKWnp3ZTU4YUh4Q3dCR1FDbmo1XzAtYjRUcHNhRUZRSU1WT1U?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 01:47:54 GMT",
+          "source": "VOCO News",
           "l1": []
         },
         {
-          "title": "你还在玩吗？微信《跳一跳》上线9周年，日活依然超150万 - 雷科技",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Mc09NbEhOTkRSMDJFb1ZRYWhxdnVKdjZaTzl6VzhRWVcxRWFUMThtN1ZhdVlhWmZUeEhCWTNsRjJ3Q1VHYlRJSW10Ty15Zw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 14:27:17 GMT",
-          "source": "雷科技",
+          "title": "3007亿、超60款手游前100、小游戏增40%：广东游戏成绩单出炉 - 游戏陀螺",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MLTRmOG1rN2NQdDJUNld6UlRkb3FBLUw4UTZSd3lYVjZNYlJLSUI4M0VDb0dCRklmSy1HclFzSUFGRENhbTFqQ3c5V284TW50?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:09:02 GMT",
+          "source": "游戏陀螺",
           "l1": []
         },
         {
-          "title": "还记得当年熬夜冲榜吗！微信《跳一跳》上线9周年 日活依然超150万 - 驱动之家",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xVTNWb19kS09EZVpMVS1DY3pjRW9TT0ZxTjRqX0xCZXJreGFSNW44Um03SmlCZ2lKWlpBc0hHYnBQYzhjZUlPWTRtRlIxMUtXMGxNbUZYYVY?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:24:00 GMT",
-          "source": "驱动之家",
-          "l1": []
-        },
-        {
-          "title": "潮讯：vivo S70系列卖爆了；《跳一跳》上线9周年；Nature官网遭攻击；vivo超大杯首发三星HPU长焦 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wOXgxZUd2V0x2cTk3LXJlcDF0RVdJNS1makkyNF9sOC1wQTlqZzlRbDR0RWEtMlpNOHduX0JJXzdwRUZCcXBoN3dJYTJ1cHNEbWVHeFFJRTM2WVVaTVN3Tjk2aU1DcDBvMzZoNA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 13:33:42 GMT",
+          "title": "梦幻西游：职业五开玩家的游戏思路真强呀，多23%收益太香了 - QQ News",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9naFUtQnJSZ29RUDZJRTVycXRPR1JlWWZnTk9vT3B0UXhiWWRnZkJGQ2hYZjJ6VDhqbThYYlhKTmtVQTRBWGxON3Y3VDZtRENTb1hRenln?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 03:37:59 GMT",
           "source": "QQ News",
           "l1": []
         },
         {
-          "title": "港股互联网、传媒板块掀集中回购潮 多家公司股价企稳反弹 - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZF9VdnE1QUg1WURNVHp6czVKMEM4Unl4NG41bTlrNTdaMHJnQ2szYXVfMXpSLXNDMmZuQnhBMS1jaFc1TFFIc1JzbHpoWlNac3NaYXk5aW9qZE9ScHotSko0Q1FBbEQ1bzJyVVJYRGh0Qi1UWlF6cUFHZlhvTVRqaA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 23:47:00 GMT",
-          "source": "AASTOCKS.com",
+          "title": "微信iOS版灰度测试云端备份聊天记录 加密存储与空间优化功能上线 - 太平洋电脑",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tQWtSckZRMVRWZXl4Vi1Ba3NnTkZ5U043eHg1eVdmSnFPSWRzeE1zSGtyeERib0tFM2R6Z1BEUkxlcmdwYVAyaDNjODVhTVRfYXg2OE1DY1hERG8?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:30:00 GMT",
+          "source": "太平洋电脑",
           "l1": []
         },
         {
-          "title": "多只地产国央企打响1元保卫战 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04SEZWbFFCQ0pqSzdJS3NNb29SVXprbmthOGsxVUlITXZIZlp1QnpYeUtEVGpRbEx2Sm1xM1pZalhER0hvRl9yLUYzV0pPX1gtT0lWZDl3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 13:03:12 GMT",
+          "title": "南方财经全媒体集团 - 南方财经",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWd0xxYkRYLTV6dlppLW1YV1NJTzdKckV4S2p4UlM3YlBveEZmdS1FcGc2LWItUS1xQzF5Z1hLVktGQ3AwWUE1dVdMdWI0V2JKbS1nQXpFMlpQcUJaNGVGbU1aMUdHQ1p6Q1E?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 14:19:15 GMT",
+          "source": "南方财经",
+          "l1": []
+        },
+        {
+          "title": "资金洞察 | 2026年最后一周：十年期美债收益率超5% - QQ News",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RcU9sbHViRW9MZGVpZXlkVGZwOUNtZlZRMy1EeFhWenFXdFJ0aWx1bVVWd0pFMGRlSk1RM2pfdUdZQjdqWXBVZXItdHJraVZYS3lEZ0h3?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:17:25 GMT",
           "source": "QQ News",
           "l1": []
         },
         {
-          "title": "迅策科技单一最大股东集团自愿延长禁售期 以实际行动力挺长期价值 - 腾讯新闻",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpWEh6WTRmU2NoODg5SWVVakNJS0ZJbGdURHNJU2V5WGhiTS1VUHFZcDVnMGhDcWN2bk1GMjByS0V5cHJ5dmxFZnRvWGpuVElDX2ktVzdn?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:51:22 GMT",
-          "source": "腾讯新闻",
+          "title": "股价飙涨134%！A股市场 又一只牛股登场！ - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KMVB2bWRSREZES0tocU00bTZMMTZ6UG9WYm1RR0FvR0E2bzhXNnhvVWhwaVZqY3g1RjRwUTFHSVhBdHNORDVsYWJQeUZjYUYzZ2tTUUx5cTVMbjlVMDRCeC1iQ1BlWHZNM21sNE0yUE9MUQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 14:19:00 GMT",
+          "source": "东方财富",
           "l1": []
         },
         {
-          "title": "《港股》恒指高开168点阿里、腾讯升逾1% 智谱弹逾3%财经新闻Financial News - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTRVaVlHTmhGZ3FMcUJRaENSUFJnOURzU1d5clBUa1U2RU9tRHFMSkpVeS1kMXlOTlpXN0xaN0tIYVpVUXZEdlVoc3l6VmRTREpnUWI1UEo1NHByTVNlblZNWnUtV1Q2cGRLUlExOGVZck1KbW9MaDVQYS0yeEhuSDJEYkpLUQ?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:35:00 GMT",
+          "title": "中集安瑞科(03899.HK)回购41.2万股 涉资约303万元 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OTTIwVU1qeW4xellFTVNOa20waERxVWtVcThZcnoxb0xJRW0wYVUxd0pEWHJjY2E0Q3luc0phNXhVZjdOeWZNd2VfU1dFelE3SjVIYTVVaGpwa2d5SmNHTkY5c3JvVnhOdmp1aDFETEs?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:13:00 GMT",
           "source": "AASTOCKS.com",
           "l1": []
         },
         {
-          "title": "汇控(00005.HK)昨在港回购20万股财经新闻Financial News - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcncxZ05oQk1RWnRid210ZmFQNU9XNVB3eU5lYktFNWJTeHJWMFJqTG5DR2VMOTlwb2U2Y3hvRGFvSTA5UkdVWEFhR3ZnNHRNdkdFeUdMZTF2WDJZekM4b2I2Z3FycHlzYUUyQzRkX094WDZQcmpkTnhjMXhmcFY3MkhRc3JJQQ?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:52:00 GMT",
+          "title": "百胜中国(09987.HK)周一在港回购1.97万股 在纽交所回购5.07万股 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIMjJpaGZQUHQ1Q1pDZFhkcnk4akhvRUFpOGU2R2t2aTU4clZCa3FCQmFlVzNsWG5HY2tWMVpWM0pLQjVJcWdFSlBHQjdVOVdVdTBTMl9sQkxUamh0ckViZUZMYkhjbFJyMk9NcU9MQjc?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:55:00 GMT",
           "source": "AASTOCKS.com",
           "l1": []
         },
         {
-          "title": "南下资金净卖出港股4.03亿港元，当日净买入小米集团6.63亿、中国海洋石油2.89亿、腾讯2.87亿等个股 - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3UVc3ajBad0VDUUF5LVltelI4c2N2TTRPXzhYRjZoRU80bU9DNGV1Nm5fdUhKSzI5bndhWXNTUWN3OXo5dlUyMk1LUzc1aUlXTk01Y3NoZ25NWUlVb1JMVENZVQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 13:19:00 GMT",
-          "source": "新浪网",
+          "title": "港股午评：恒指国指涨1%，中字头股发力，消费股普涨，半导体股弱势 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZUxLQjBKNFp5YXYya1NDSWVfeTVqQVdwRHA5dDJZMVo5VmZxSHNCTU5fMkZncERQS0JDTVFXYmlNQ2xhVURsaVQyTlpRa1dSNEx1bXN1LUdjcVE1NGhSNEdEZEw2UG5FRlE?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:01:38 GMT",
+          "source": "TradingView",
           "l1": []
         },
         {
-          "title": "小米(01810.HK)昨斥逾6,020万元回购251.82万股财经新闻Financial News - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcnAzY1MzNkVjeW9zQUZObF91M1pnRVN1dHluMmhKWExiT0pPd2I5Wld5M3lVSmh6d2VMUEpJUVFUXzRfaGMzN1dZRW9DY2NmdDk4amJxS0FIZ1A0RlRWWFF2alZmbWxNcUUxN21vek5acWhMWXhpY2VHcjZrQ25SbEFxaVBfdw?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:05:00 GMT",
+          "title": "2026年中概互联TOP20中19家企业市值下滑44.7%，AI资本开支翻倍致自由现金流缺口近500亿 - 虎嗅网",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tS2FsdUtldllFS2pvVE9ScW5odE5jSDBLS2V2NjN0Rkt5N2lGLTc0bDNXM2RqRG9zMDFDVTZ3ZmREbmJjclRvYW0zRHJxbXFERGNHTA?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:00:39 GMT",
+          "source": "虎嗅网",
+          "l1": []
+        },
+        {
+          "title": "百度(09888.HK)昨回购19.5万股 涉资逾1,162万元 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85Z3pJMm5yeldPakRoWFh5RS1LQ1hOdi1nVXlrOEhxZ05mWkdTaDZ1LWhEdVFOTWFqbGRySVR4Q05GM3kyQmp3ZnFnQVVybU9CWlNqbEE1YjR6TmpJMi01N3pSaWV0NzNpTlZ2cXV1UW4?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:04:00 GMT",
           "source": "AASTOCKS.com",
           "l1": []
         },
         {
-          "title": "图解丨南下资金净买入小米集团、中海油和腾讯财经新闻Financial News - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFQyMnlOdTVIa2pfeEpzYVItczVZUW0ycS1CN1hyNzVPanpFLUt5U09KQWVoTnFtZFFLZEpLVW82QkdNa2hWQzVfcmt6TlBNVUN2cHdFSjBmWEVscU9JOU95U1NNbVNfVC1ybkhhdE5tY0hVdzVVYnpQeElNdk4wdjJlMDQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:16:00 GMT",
+          "title": "快手科技期货2701期货价格、走势、图表 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5bjF5aC1JM0JWRG5BS2toNnB5OEF0TFN3YjFmYld2SzZNVnYyX1QxUDBkMjRndlJZVTJiU2dpSHIwX0o2c00xNDFSZDhBdVp4bEY0Rl9LMkpzdw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 19:40:53 GMT",
+          "source": "Moomoo",
+          "l1": []
+        },
+        {
+          "title": "AI赋能企业创新发展，真烈AI·WorkBuddy 产品交流会在合肥举行 - 中安在线",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vbG9CaHBrYVpFUkJJZWx1VDRZZzFqa3hUMDVGbjBVQVpIRk9ieklKSGdVQzk1VHQ5Z2d4TGR4akx2UzhuSVNQbnJ5OHZ4dUpWZnpFQTV4enZwQQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:09:00 GMT",
+          "source": "中安在线",
+          "l1": []
+        },
+        {
+          "title": "WeChat Pay HK及微信支付搭车码接入港九小轮航班财经新闻Financial News - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWlCQ0swMnBKNTNnN0V5QjRxbzMxWFhjcEx6ZlJQV1FSZjdGandCOW5zdU45TmFhdjNXVzhJREUtUWdmR214Z01LRXdyNFhOQWo2Yjg1Z0pJZzFDcERWN3NOQ0NNcXdZLVlvc1JmZkV3V2NNRFBWZ3p0YzNyVHY5NE5IbmlzZw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:11:00 GMT",
           "source": "AASTOCKS.com",
           "l1": []
         },
         {
-          "title": "资金动向 | 北水扫货小米、中海油，连续三日抛售阿里 - 格隆汇",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqQUFVUl9wRFNYRTVrZHh0TUFLcm12YUpxX1FFSER2d2ZUa0NJNzVNMzhpdkdMTWxIbEFEdFVHQ1pCYWdNNXZLSnhRUQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 12:22:19 GMT",
-          "source": "格隆汇",
-          "l1": []
-        },
-        {
-          "title": "比特币暴跌 43% 打脸 15 万预测，灰度 Bitwise 周期论失效 - QQ News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JenNhbjFPTFB6QmZqNTl5Vm1adUVra2d1djYwLXdnblh2RUY3Wkx1ZTFJWnpYMEFWZEcyWDhGRlRQLXRVcGtna2RabFVGb2VjcXZLeGlR?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:31:13 GMT",
-          "source": "QQ News",
-          "l1": []
-        },
-        {
-          "title": "昆泰完成超亿元B轮融资 加速国产磁悬浮分子泵规模化供给 - www.itsdw.cn",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VNmFMWHpxQW83SUMwbW5CR2MwVnhpNV9FVGs4TVNWeEJmOVFoMUJqWEJYc25PMW9CZDY5Vl9oOWh4VEdRX2Etc2FSa1M?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:35:06 GMT",
-          "source": "www.itsdw.cn",
+          "title": "基金市场概况与资产配置观点（12.21—12.27） - 潮起网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qbzdCU19LLUxVcVRoeVBXdkh6MUEzWGxhemc2Xzdac2N3S2lSbmtlUzRyQ1hnSHVtZ240SFRpQ1A3SGFpNjk5bnpQQnhmTlFwRDVkSEpTamN6Sy1MQ2I1UkR1VQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:30:25 GMT",
+          "source": "潮起网",
           "l1": []
         }
       ],
-      "flagged": []
+      "flagged": [
+        {
+          "title": "腾讯云AI网关发布新版本，通过单一入口统一管理AI调用 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2FCSTAyaWk1RlVsaWlQY3psemFkWlZ0cXprcUxocnFFSURUNTBoem43VVpjd1p5V2ZtQWZ4VG1uOVhRUGZ6ellkMWNhUW1uVG5SNlYtTnBBNzBlekYybG1TTEM2YXdYY18tV2s3UlVPV05UUFFleWdJVWkwMWFSbndoV1NkTUxvWnVoX1VGR0JfZWtFakk2eDFMWmg1T2NiREJJY1pqVVVGUQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:00:00 GMT",
+          "source": "Moomoo",
+          "l1": [
+            {
+              "id": "TC-3",
+              "text": "微信 DAU 同比 −5% 且视频号+小程序使用时长份额连续 4 季度下滑（AI 原生入口替代）",
+              "keywords": [
+                "AI 入口"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "元宝失利后，腾讯又推AI助手“小元”，大厂抢入口，用户却累了…… - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjB3OGhBbF9mY2JmZjEwcUNCUlBEemdZbVVGd0kxSjhFd1h3VXNmWXlnSXo4dDNmV3VJNWJWN2s1Z1lOT05WRktpSXV4NzRMcXRCbzV4dVNxRXIyLVdrXzZyTWJXNmtXbkpzamp6alkyZHN3MjVTQkR2R1ViU3Vtb0JsYXQyX3Z2?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 15:46:16 GMT",
+          "source": "搜狐网",
+          "l1": [
+            {
+              "id": "TC-3",
+              "text": "微信 DAU 同比 −5% 且视频号+小程序使用时长份额连续 4 季度下滑（AI 原生入口替代）",
+              "keywords": [
+                "AI 入口"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "moutai": {
       "ok": true,
       "items": [
+        {
+          "title": "贵州茅台，股价创反弹新高 - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBobG54NlhuVFpTSEtlS1FHMUFUaXpvMlBXTGttaEtWY2lhay1fX05TcDJWaWI4RGZVellhRW1WSWxYRHNOVUJTQUZPU2JlNU9hdjJNaW93cEFFeUdndTF5S0lET1lkdw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:18:19 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台股价创26个月新高，总市值逼近2万亿元 - 21财经",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOXA5dkYyakVJSUFGWHlQYkNDS2o4dHZKbEZPaWNwRmhJRlV4YXgwcm1ZVVg4blNNNVNMRlFPMGMweDJkcFV0UmFiV2VOLXpWeEVfbXQtcVhtcC01bThBTk8yRGExaHJZdmdmdnNUYzdwYVQ1ektwbTM4emxoR3RrYU1YcXNkZ0NBcjlxdw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:43:00 GMT",
+          "source": "21财经",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台股价创2024年10月以来新高 - 中华网财经",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HTExnNzBMRnVCWEJwWUJpWnhiUmdMUzJhTmpNSWdOTFdtUHVid3hnbHRBT2oyN2hUaDFBT1ZTOUlKWXNub1JXM1dRbjVqdVFOc284N3pSclFJVXRUdzJycVJ1OUFFVlp4OXhydzE5SQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 08:07:21 GMT",
+          "source": "中华网财经",
+          "l1": []
+        },
+        {
+          "title": "主动ETF十大重仓股名单未变 贵州茅台以4.37亿元持股市值居首 - 观点网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SSUdYX2FUdHVhUFNkNGtCVXdQMUl1a3N3WFBDdXJIOGR3MnRmQ0RDNEtBa2xGSHNQU3BfanAzRXJNOEJrdHUyS3VaNkphTEFoTmVkRlNZWGdQUjJvdDR2Zmp3?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:59:53 GMT",
+          "source": "观点网",
+          "l1": []
+        },
+        {
+          "title": "从“高股息”到“高质量”的跨年切换！贵州茅台领衔上攻，红利质量ETF招商标的指数午后涨超1.6% - Jiemian.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBadlh3RlJyLWNVekw1b1F3Y1FXNko0WGRfVlBacy1VcWhMUUMzYkdIcnB3VXVhcDNqSklzSUFQMkg0RFVBVW95NjQ4ZThOZ3pxT3JHMk1mUDI?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 06:58:10 GMT",
+          "source": "Jiemian.com",
+          "l1": []
+        },
+        {
+          "title": "白酒板块再度拉升，贵州茅台涨超2% - 新浪财经",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUFIzX1VDSV9GRmtla2JYOGFUTzVoNUhFYzlIdlh6NTVIYWNYbEJGUkhmZ0ZZbDY4eHhVVVBoeDJDbllmQjlvMDZiaVJDbnRFOUIxNDVORVlFLV9YU1hNVmhIRXFGTlRKQlYxMzJDSEZxdHBVOFdUMTJsYVh2TDdQaw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:18:16 GMT",
+          "source": "新浪财经",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台涨超2%创阶段新高，机构称白酒悲观预期迎来修正窗口 - ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfOFVMNGJHN3A3Q0ZKbkdKeUlDYldyb3JVQ0RMNnoxUXNHTXU5dk9GRVpGWXp3UnhnMHlwUURSTVZtMXJKQWRuTllkSE5UVmJwcVo5bnNkT3JYdkF5Qk0zbg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 08:05:17 GMT",
+          "source": "ThePaper.cn",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台涨超1%创26个月新高 下半年累计上涨超33% - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFJXT01RTzI2eHZEV2xjSEJMNGc2SjZsSHFYQkZFSV95XzY2aWdEenI2aWtVbXVubVRNSFlmVnpWXzBSRF82UDF1TTVxSnIwTmpRVG1pYnJDUkp2RTl5NEljYl9hcWprWFRzV29VcVYzM19uZl9PVGhSNjFvSVByWnNR?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:30:00 GMT",
+          "source": "新浪网",
+          "l1": []
+        },
+        {
+          "title": "A股异动丨白酒股逆势上涨，贵州茅台股价创2024年10月以来新高，下半年累涨33% - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EcDhYT1hyYWM3eTBXZzIyNUs2d1dzWTItelBxZ0V0R0tISTVBSmhsd2RIVnYtZ1J3UWZXelNFSDMyeG5idVpFZ2RUMHNkM2hnNkNNQU53dVZKMTFSTS1pd0wxWHBzWGZ4MkE?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:10:39 GMT",
+          "source": "TradingView",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台股价涨超1%报1548.58元 创2024年10月以来新高 - 观点网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIUkt1WF9sYlNnRTE0SFJJVFp0RTVWQ1BhdHM5ZHpwYUNWMXRQcVBXc0xub1NibnBVMW5GQ2hOcEEzOXJXVC1xbDdHQ3J2ZlUtVmhpWWUwRnQwWDctMkdYTDR3?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:57:51 GMT",
+          "source": "观点网",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台涨超1% 刷新阶段新高 - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZU2FldWJ6d2hUQUhoSnBFWlZnSUxlcUhicVZwaFNBWm02VUM2Mm9VaEQtbDVEdHJ2YjU4SUJhWjVKMF9XUzNJdmRzdGVjWWlDV1EtNXFVYTV3V3VkQTg3NGdZT1hjQQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:41:05 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "A股唯一千元股，创反弹以来新高！ - 21财经",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXJZYWtIUFI1N0tIbTlXODUzMHhzUUFrWWd2NmR1MFc5aHVQdFRta3h2Q3FZVU55NFljcmZVYW12UnBKbzFIakVNQVRTd2N3RDBpOUhEcnZGNlVmSV90OEl2eExmSDdiMENxc3BxMEYxR0xGZ2c2UFAxSV9KTkpoYlNyRHU3SVJEdlpiVw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:27:31 GMT",
+          "source": "21财经",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台涨超1% - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IX3JaZmhsNnJPN2lOQ2lDdE01WkZBT21fUzVCVi0yUm1SOGJra3hUb2xEUWlYYUMzWmUyMlpCQkpjczh2VHpReDk1dTFNYkZjcDBmX1RuWUt5cFRIRVpJVU9RVER6UQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:17:06 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台涨超1%，刷新阶段新高 - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sRXM1b0R6cWRRMEdkS2tvUUlSQWo0SzZudm5PaVA5QnduMi1EZm80Wk8tN3pUdmVpN2xsaTluY3NEZHpZVzJzUUFybTN0YjRRYjFnMXc1LWZGUHdINFEyNzB5dDlOQQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:28:17 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "以旧换新重磅政策落地，贵州茅台涨近2%刷新阶段新高，港股通消费ETF汇添富(159268)指数涨近2%，消费ETF汇添富(159928)获净流入超9400万元 - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzWFlPV05uRW9VeE10Nmg1NVNOTkxYRjE1VkZoYnJyaGRrNW5UUW9kN2FNNUZCbWYxR1hHRnB4Q1FaaVZqNk5KRWNFYUh6NXFkY19VRzkyWU5rSU0tRU1ITUJCa1NuQQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 06:02:15 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台：融资净偿还913.57万元，融资余额142.08亿元 - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SUWR1LWd1dEVTNGQyTXRHSUJ5T0JXelplWUs0YzA3Q1h5QU45N2tIbnNUcERfNkFINzdyeDhJU2RKRjRpeUQ1ZzAxVHVFSTd2OG83VUxzeHRGY3VhSzJiZHlKbzF1QQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 23:54:14 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台涨超2% - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmNyV2czZzNBTEVqTmo3VVRZY05PSENES2VNMmthT3o2SnFURW9wYVdOVkpOVXdBbUtHVlhmR0xXR1ZCMVo1ejh2b1BYcXBrVmcycUhPUlRYNk10Y3ZIc3pfZE4yUjk4WnNnSTNYUUZuOVV1cTBvdnVObldvLWFiZHhLMTNQamww?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:06:00 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台(600519.SH)：12月29日获融资买入2.97亿元融资余额142.08亿元_公司新闻_财经 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MTktcWg3MFZPcU1zb0E3VXpLZ0FXa1I0TS12T1JSYnNQSm9Qd3I1cmpMSW9xMGxoMFpwNDgtcGdQQ3VqRlFtU0E4WnpHTEkxemt4dm9xdFFDWUxndkszNw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 01:59:00 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "《股市简讯》中国“股王”贵州茅台一度涨1.8%，创近11个月新高 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45WFM1Sk5VVmZZQkFIZEtTTkR1c3pTWUIzX2tJalpOQ3NRcEdPbXB0Q2xkaTVnVXR4eFhBbk5jZExyMEtPa19LaDQ3eF9EMGVMZGVJQ0Q0aEFCOEVXd0h6b293S3VScDdkUGFhaEtIX0xpMlpDMTRj?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:23:01 GMT",
+          "source": "TradingView",
+          "l1": []
+        },
+        {
+          "title": "茅台上破1550元 刷出阶段新高！白酒股逆势走强 板块已处调整后期？ - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TbE9MTEhYSUc2YXhiT1dVOVY2Yi0xZVhpcUtnMG1WbXc5T1ExVWtRRy1FamlCMzFVaUhrVFNfNktzVDlTRk05UHdWV3FKSlEwZnJkMlVjVjNiR29XREN3cFNCNA?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:07:53 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "阶段新高！贵州茅台涨超1%！A股年内分红超2.5万亿元，红利质量ETF汇添富(561650)指数逆市涨近1% - Jiemian.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jeXlETm5MRlFSVFVrM0NFWmszR2o5cnpCZkV5UmtFc25nam1mZ3NaRjkxd2Y3bE5VdEZIQzZQb2I0Z2lMckFkc0M5UmZZekM5OV9sZ25hWG8?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:28:28 GMT",
+          "source": "Jiemian.com",
+          "l1": []
+        },
+        {
+          "title": "午盘异动，A股“股王”半年大涨超30% - 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44bnpyb3A5eWNScFJLcE9PMlFRMWwwREFvOUVLNm80RGlHcWluNXAtXzBSRlJIc0ExQ3hyV3E5VDE1eHppVENaN2M3MUIyTkpl?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 04:05:57 GMT",
+          "source": "凤凰网",
+          "l1": []
+        },
+        {
+          "title": "茅台，“重估稀缺” - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92aUw0R0twODlqbjRnS0NSUlFhcWtBUWJyUDF1UTdPcXNzc1FYQUpydzRwendwMTNWRDBFaTlxMW1nOGFheVN5MXVQd29LaV9YMDM0UHRHTXB5c1hDWWg4UQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 13:44:57 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "贵州茅台盘中股价1561.12元/股 创2024年10月以来新高 - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPN011NEZDTllHT19oSnZPYTFEb0JuUF9FNXY0Q3hXWExES1Eycjl1NWRiYVRlVUwtM0pqZkpWY1NVQmFCQnFvekFsVXdzbzJ2UXR6Q3JfbEp0OHZpMWtWR3R6QXZ1Zw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 04:31:09 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "股票行情快报：贵州茅台（600519）12月29日主力资金净买入1.19亿元_主力研究 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yNTY2XzktRFNHRkNYUGszQ2ZMSlZBRjFEOHYxLUFFdjMzV0UxclZlaXV1WnlwZDdzUjVpUlIyYUlrM0QzVzJsYlNTVHdZU09GTzdJakFBWXpyNTkzc182V1p3?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:36:59 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "行业观察｜渠道之问：面向2027，贵州茅台如何“蹄疾步稳”？ - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTNKWTU4c1ZTYkdEWE1GWHhoT0dBLWVtSWxTRHdNYWNSSlJEQ0I5amJKSmJYRDFMZkFaazFTbkhHWGMyYkhTWU1zanNFVHdjN2MxNk1zVVZNZS1jTm5GUElBdEVjRlVud2dEcE5BNXJvWDdOQTJvYVY4T2ZNYWZhS2Q2YV81Y1pH?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:55:00 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "茅台、海康、招行三大权重齐涨，红利质量ETF招商(159209)暴力上攻！ - Jiemian.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OOHdZX0wwdnpMMXpRNF91M1BjS3lEeHBsWjIwTUoySVg2V201eFFsMWdGcmZ4SEdJVGpvZmp3UGhDbnJXUW9VMm5lel9RemJKVUhyVFMtdl8?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:56:15 GMT",
+          "source": "Jiemian.com",
+          "l1": []
+        },
+        {
+          "title": "浙商证券维持贵州茅台“买入”评级 2027年改革红利加速释放 - 观点网",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tRDVWWnJ3VnNrNkJxU0RYbTE0dDB2RzJDZGZpVVRQU1lScVJUbFFsTEJsaUR3Z1NfSWY3Q0VuSk5vQUJJUkZQNjVycmdXZw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:54:01 GMT",
+          "source": "观点网",
+          "l1": []
+        },
         {
           "title": "陈华判断白酒进入减量竞争，茅台启动赛马机制 - 国际金融报",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tQTVLMHFBNGNZbnBDWEVpYlFOVWpEbkZLbkNyeUYtZ0ZXZGV2bWhtNXlQc0R1WXlLQUh6WTNlZXRpU0wzenF0T1NadEJzbnU0enFWSTJyT2NueU9Mc09vMVpqVQ?oc=5",
@@ -983,24 +1412,59 @@
           "l1": []
         },
         {
-          "title": "中际旭创、贵州茅台目标价涨幅超30% - 同花顺财经",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4aGtUaUlvSHpSVWJvSEdQbTEwTG5VQzVTN0IxdkhNUDJZTlB4UEFvM09kZW1RbmRQcTk2WU96UXowdFgxOEp2WlR3d2RKc281SmlOTWg5OUZJaV9ic05GSmFR?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:27:53 GMT",
-          "source": "同花顺财经",
+          "title": "记得上半年有句话很扎人心：“买你的老登，买你的白酒去吧！” 结果，贵州茅台股价再创26个月新高！ ​ - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qNlNadHRzUTV5WTVaM1VWQ2Zhcm1jbmlDdUZacGRWNDJYc1A5X2xRTTdIQjh2YkZHMkFmTlhnVWw5VGtIckVWb1ROYVVjQ1o0UFlzaUxsUnJwN1k2b3hWZlZRZw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:40:00 GMT",
+          "source": "新浪网",
           "l1": []
         },
         {
-          "title": "从“卖酒”到“卖生活方式”！2027贵州茅台酒全国渠道商会，释放哪些关键信号？ - 财联社",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hZVlDbEdwWXhuTHpFUGMyUXUzZXpSSkxnVFZwa3ZPNmhEY2o4NENyaVdnRTV1bWFKT0ljRGU2ZFRUOE9xTWozdQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 13:44:35 GMT",
-          "source": "财联社",
+          "title": "贵州茅台释放了一个罕见信号 渠道转型与服务跃升 - 中华网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lN1cwUXZYMTRDMTZpd3RsakRaWW5mTnRIakt6VzBjeHk5UFUzdXh3c2RqbnFHSndMcl9pb3RTM1lUVXdVWGNCTVNSSXNNRElXTklXY0k0NURGTUhaQmJJNHNLRlZKWHBrbTI2MVFRY1k?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 12:45:17 GMT",
+          "source": "中华网",
+          "l1": []
+        },
+        {
+          "title": "茅台代售“赛马”落槌：最高佣金8%背后，加速摆脱飞天依赖 - ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yTlBLd2NLY0NTeEhKMmY1VkRrVWVMU2JSSUtzb3RpSGswVjkwWC0wZEdmSTM2SGEzZ3NCZUtJaFp6M1FfdEdsNmJpQkdVc0hNSnJwZWtvNTFpYTZoNWZxcg?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:10:45 GMT",
+          "source": "ThePaper.cn",
           "l1": []
         },
         {
           "title": "茅台酱香酒的“成年礼” - 东方财富",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01cmEtdFRDaktpOVRUVGcxYUZCLUFLVWVoVWZMUUM4YU9vazY2c0NXQlRBRGc2bXNVbTBkRlc1MlJ3TVNNU3BzeWg3SnFZblhtRnlFNnJYV0dsWVNRTHEtX2RSVklOQQ?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 04:30:53 GMT",
+          "pubDate": "Tue, 29 Dec 2026 04:31:54 GMT",
           "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "1561元/股！A股股王，又创年内新高 - 同花顺财经",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xZm0wQmxDRnlFMktsbHFWek11MG5SdXYtVkxPWG1kdU9JcXBPNVFxREdOM0l2cERzdG4ybnFpUzBPeFpGdFBSVEt4MkN5cldWQVNzU29RSE04WVVTMjA2Tw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 04:19:41 GMT",
+          "source": "同花顺财经",
+          "l1": []
+        },
+        {
+          "title": "茅台酱香酒的2027“减法”：更名、向C与滋养渠道 - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIeUxzMTZpck40eDU0Wm91Y29mQXNWMDdFdW43dVc4ZEtZOE4tRXpSWHF3QWhQVHhaVDVoSG5jem1fc2k3QkVGNHI3c1NWQnVaRzlSd1hUZGZQdE4yZTFyTmlXTHV4QQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 04:36:17 GMT",
+          "source": "东方财富",
+          "l1": []
+        },
+        {
+          "title": "可能再也没有罚酒三杯了 - 中华网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzNWpGa29aRVNRS19ENUxXWm1Da2FtUEV4TWljM1l5ZGZfUW1vTGZheG5Bc09SZmFIc0F6MUJlZzFQUDhuX0NwRHdPMzhwMklZeWtQd2JKN05jcmc5OUg1RTFPa1lxVXMyUjJ3WkNBTFA?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:23:08 GMT",
+          "source": "中华网",
+          "l1": []
+        },
+        {
+          "title": "改革红利加速释放，浙商证券：维持贵州茅台“买入”评级 - www.caiwennews.com",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NFNubURrdk91dm43TU5XQmxKS2E5RDB2S3ZNekZCMlcwYl9BZlN6ZVdiaUdBV29ubU5LbGRxSlI1RFFHY0k1bDFBTUtrWVpKcXFFMnd1X1gydDRq?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:18:27 GMT",
+          "source": "www.caiwennews.com",
           "l1": []
         },
         {
@@ -1011,143 +1475,80 @@
           "l1": []
         },
         {
-          "title": "从“压货”到“赛马”，“股王”贵州茅台还能涨吗？ - 川观新闻",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Uc3Z0UFJPS19xYU15LWJmSDZPOFByakdjVmtKeGtZQnVLeFdvTVhCQjZNMVZ6Y3YxaFNkZXZ4d2VCcXY1dnpjRzYxWTZrQQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 08:50:00 GMT",
-          "source": "川观新闻",
-          "l1": []
-        },
-        {
-          "title": "茅台酱香酒的2027“减法”：更名、向C与滋养渠道_财经报道_财经 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hM0J2dEtvM2FMNGI3ME41aHpHSE55bVllSnNvODR4cHpKWTVCVENwbE5SSUh5YV9ScWllVU9oOWxEeDFENXdwSmFIN2ZwVXREQlhJWUZyVFVPMFpzUS1aQw?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 04:02:07 GMT",
-          "source": "证券之星",
-          "l1": []
-        },
-        {
-          "title": "茅台代售“赛马”落槌：最高佣金8%背后，加速摆脱飞天依赖 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmtxYWw3bGpwYVlSR3lHYUQxYWlyZVR2N2VGRExhRFhycEZRZGhrSmNZQVZHelVFM2FBZHJCd0JIMGFENEJldmw1U3h4LWdBU0lheW9id29tbV9kQ1Y2S1F5Y3A5Zy1LUTlkUHRSWkdNTVpuQUZNZG96RmFCblYyV09TbmRjX05s?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 16:24:38 GMT",
-          "source": "搜狐网",
-          "l1": []
-        },
-        {
-          "title": "贵州茅台2027年将按季度审查酱香酒配额 - Vinetur",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFhNNFZGRTRlZ0N3V1ZZTWFhWXd6QUVRTWc5LWtvQkpxSGtaNWhxdlNGb2pTWDI2bEh1ZWhuTkVIX3JpNC15Nlc5LUxONXJqaktuMXZzcnZubmxTLWc5aDJCWFRQck5veEg1Q2paUGZxWHJ3OEoyTDM3a0FoOUo4TEd0LXJHb2hiem5oVjF6SzBJSWhTNVZ3NEQ2YWszR0RUNXpCRnIxcFBfbzlaQ21LRG5VT2RHNWxteHRSZExB0gHDAUFVX3lxTFBRSzdDTC0tRUY1a041OTBSLVhUd3RNZ3lMSXlDMGV0dnNWbFJ4ZlFna21fRVpfRkhBNGZER25vTThyTXQwYXR2TFk0VkxJOHZLN0hidXVGai1Qdk9NMUFMOVNGSlNuQ0JKZ3BDQ0FTM3BHdUFGS0VuU29VakgtRENOM2xTZWhBQjdVcUs4M3JhdmZYUGY3ZUpHM2I3Z1dmTE5ReTlaUE1XWk1BeEVPbm5sQ1JZRjZQQ0ZTUWhpbnF4S19sWQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 20:16:49 GMT",
-          "source": "Vinetur",
-          "l1": []
-        },
-        {
-          "title": "主动ETF最新持仓：药明康德获大幅增持，京沪高铁居增持首位-证券之星 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WemhiQVc1WFpqTjBOUkc3R1dFbHAwVWNwR3JFOEU5bXhGZDROQV9EeGFhNzgtcUh4VWYxT1VsbkM2TjFKaHlUeGNLSUItMjZmbXRTZ2JTWVJVeV9LTlE?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:35:24 GMT",
-          "source": "证券之星",
-          "l1": []
-        },
-        {
-          "title": "2027年贵州茅台酱香酒全国渠道商会召开 - 东方财富",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0VzZsUjhIS2tfdTUyRjU0VzBHZDRjcGJiMHMwdEI5RUFYVUhpc2xvMUM0RW0ybFJGQWl0OURyQVNFYzkxQ0laUG0wRTBVQklSMTk2d2h0LUpJcllNQldjS2pfR25pUQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:41:10 GMT",
-          "source": "东方财富",
-          "l1": []
-        },
-        {
-          "title": "主动ETF“满月”净流出超150亿，重仓前五全是“老登股” - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbU0yNFhYUmJmMWJhUXk0ZjVvcHdtZzVHemJweUFLb2FIakRmbXUwbzM4ZmdjNlZiM0M4UnlHWi1uUXB1ODhjeGZ0dTEzNG5KLWpkWktab3JQZ1VHV19yV1Nod0pNR3RNbFhmVkxHWVl1SlUwT0R2RDNjSUFpLTdkejFCSm9JX1NqTDR0MlFENVd1Zw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 19:49:00 GMT",
-          "source": "新浪网",
-          "l1": []
-        },
-        {
-          "title": "贵州茅台将2027年经销商最高佣金率上调至8% - Vinetur",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc21veXo2Sk9tMVJ3RmVhZ1V6d2EyTEd0dHpvb0k5TTFDQ2RidnBrdWl6OGQ5RnVKeXJISWhSYzh2YmRreDl1OGctNWtQckdUamVXT25zYms1VTZrd1VqeFkwcmI5ZG9YSGE2WEZHWUpZOExtc3FtZ280NUh5eFBqZ1ZYbGcwUW1xZVQyRjVpYnNzZ19HSklHLXU5R1BWVHpNSDdiNW0wNmdGWGZjdFhGSnc5dUrSAboBQVVfeXFMTlBERGlBNVdiYTBJR1RNX3FzUmczZVcxME5vWUE5cVlNZHhLNF96NzFCZ2lDbEV3V3R4WjMtaUo5cTM4THp0aG5hUDRjaWdrSDh6Rlo5Q2FXalZYMXRwY2p5bS1lSEc5QU9QZndjZEs3Z2pWXzBBWHl4MUFhVFltc0prUEI3ME5yN2xpTFVTTDFqSldOSEdWTXdock9FZmNBMEM1MEkwX1Zza2xEUDQ2VkhIT3ExN0ZDcFl3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 14:27:56 GMT",
-          "source": "Vinetur",
-          "l1": []
-        },
-        {
-          "title": "茅台酱香酒渠道库存率先实现出清 2027年打造60亿级王子酒、培育10亿级华茅酒 - 东方财富",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yZk1hS2VZN0NTS1hxeTZISVAta0hvZVcxcUQwYUJrMThhX3lGc3FrUXFieVBwcjItSUNsLTV6RFctcXRxOWo4bmc3WENnVnJKRzlUVUpRS1liNC1RbTFNZFRxcW44Zw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:32:52 GMT",
-          "source": "东方财富",
-          "l1": []
-        },
-        {
-          "title": "三端发力，茅台酱香酒赋能渠道，厂商同心“全面向C” - 上游新闻",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96Rk9pQlB0LVM2dkN6Vm9rNUVGVUFlSkUybHNGV0dIeVUxLXB6MV9lT1pqNFhNc29pRFl3Nmo5bjZGX1VxUDBqVEpJbzJVdDY2R3VJVHYtdUlKMFhXS0FSWA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:49:46 GMT",
-          "source": "上游新闻",
-          "l1": []
-        },
-        {
-          "title": "A股“股王”，再创新高！2027贵州茅台酒全国渠道商会，释放哪些关键信号？消费ETF汇添富(159928)近5日大举吸金超3.2亿元 - 新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xM0ZMbXM2bWRleEg4azVxMl9KZmtqSjhkekg3MHVfRmh1czFyQVhwTjd3RzZSamRYZmdBVHliV3lqMnlCOXN2ZmVDbW05RHJwVEhMWERjcFNUZ2ZFcUtLd0U2ZFZ6ejQxelp0ZkI4cXVWR1EyQ1lKaQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 05:55:04 GMT",
-          "source": "新浪财经",
-          "l1": []
-        },
-        {
-          "title": "A100ETF南方（560380）开盘涨0.47%，重仓股中际旭创涨2.00%，贵州茅台涨0.00% - 新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUJZZGk4WnVuOUUtcVI1RGgzZndIVmRUM01rUmtGVHFaejZZTE5xdkYwQTI4d2daT0wydXlKeVRkSFBYZnBoUmpyTzZMU1B2OFVhWU44Q3Q4SlZhODc3U0p2M2daeGNfcXVzRnVXRHl2Z3hqVFlGLXZTZlZ2aEh6bG5rZHYtbFpZMXlHMTVsdnVaWW1TNDRPeg?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:43:58 GMT",
-          "source": "新浪财经",
-          "l1": []
-        },
-        {
-          "title": "食品饮料行业周报：茅台更名定调渠道改革，白酒悲观预期迎来修正窗口_行业研究_研报 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QUGUtTnNBazlIVHNvZzVQOG1BTVFKMVpQN1U3V2hoaDUyd09SSGl4aEpjZnVyZjF4NzhmZWNkYlhvcDdieWcwc0xIWk1SdTRmZDNHRXZLVFlnRzY1WFZxYXpB?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:20:00 GMT",
-          "source": "证券之星",
-          "l1": []
-        },
-        {
-          "title": "18 股获买入评级，茅台获2 次关注，英集芯预测空间近70%|贵州茅台|英集芯|上涨空间_新浪新闻 - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03YkY2NVZHcGhKSEpCY0lrZWtpSmtUT0RDYkdZcG9uQUlYYWVoWHFyTV9GZk4xZy1NR2RhdkdwdHlqR2FkZDdWTDRrd3NVWGNZczdtZUpoek1kVDlhZ21NRGpkcw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 13:27:00 GMT",
-          "source": "新浪网",
-          "l1": []
-        },
-        {
-          "title": "研报掘金丨国海证券：维持贵州茅台“买入”评级，推动渠道商向品牌运营商转型 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByVTZnck0wcTJBTktCU19ZRXNzM0FLYXEwUDBmTWMzNlNSNXk0R2ozdl9GX0RuWXVOU25hTy0tOXZ0VDRYTTBYckFmYm5od1JwbnI1Q3J4U1RqVEhzbWNYZWFkWlh3aEthRnc?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:31:23 GMT",
-          "source": "TradingView",
-          "l1": []
-        },
-        {
-          "title": "【酒业】茅台酱香酒渠道商会定调2027，渠道商由分销转向区域运营 - 快消品网",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jSk96a3hIbG90V01aTW1abS1XcUh5R1lrS05nR2p0SzQ5Zmw5Y0Fmd1pqbzd2OVV2SVBDLUVvd2V1a2VTZXRXajdnSHRnQldrZWM3SzVwcGYxZ1E?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:02:00 GMT",
-          "source": "快消品网",
-          "l1": []
-        },
-        {
-          "title": "新浪网· - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwckJZak13V2tVd1dYZGFGNVR1Uk5za2V3OVU3dXJ2MFlCQ18xRkVzY2FrbEZ3TUc0dGYzTnEzdkJadTVqRi1fQW9pdnZZa0c5TzVLTEV2LTRYczVtX3ZzREhMRQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:47:00 GMT",
-          "source": "新浪网",
-          "l1": []
-        },
-        {
-          "title": "推动渠道商向品牌运营商转型，国海证券维持贵州茅台“买入”评级 - www.caiwennews.com",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9keU1hSzFERnVHb0QwU2tBYjRkS2dkNk93YXhoLW5ZUGlmU2tiVDBYY1RVRk9FelAtXy1UZkdsanBMcTU2TGhxSkN2SlFpTmxaYU4xRUJyOEs1M05w?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:32:14 GMT",
+          "title": "茅台酱香酒开启新篇章，国海证券维持贵州茅台“买入”评级 - www.caiwennews.com",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWUV5RUt5V2c3N3ZLUzQ0NWdjYUtXcnRqZGtfdS1mSm9xeDdaZjNydnM0YTlaNFoySXRibjV6clFqSk15UmwwczRBdnRKUTNnWkFrWld4MXRHLUlE?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 06:53:33 GMT",
           "source": "www.caiwennews.com",
           "l1": []
         },
         {
-          "title": "茅台非标代售佣金最高提至8% 渠道利润来源变了 - 同花顺财经",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Selpfci1YT28tQng5RTAwSjd6NXJ0WU9reWYxOUJoSE9RcS1ZYTVlUnljVFhtVWJpNG8wdWlLLTRKMkpDWDdjMk9BVF94VWVsMkFpQl90WlUwVVI2MGNJaA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 22:29:41 GMT",
+          "title": "酒商为何不愿垫钱囤货了 茅台低头求变局 - 中华网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OUUdQQUhNTTQ2bm16SC1HNTZpak5JUHpOZUFDNHF0UWRndGtnLWFHNDY2OEFVbnlqeVRYNndEZTZUU3QxN3FfVjR5VjBTTExlMmVwQVlWSmF2WWt3OXVlU1BOajFERk0xWUZqaWRKazk?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 15:14:05 GMT",
+          "source": "中华网",
+          "l1": []
+        },
+        {
+          "title": "营收进入白酒前四，重新认识茅台酱香酒 - 腾讯新闻",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTklCeWh1dVRWN0cxMmcxNnBmSG5FbFNTeEpxdm83cVdDWjB6NlhCQ2FGVHh4emFuQmxsdFNXeUthTkJieFpIM0I5Q1NpUEx5WTg3anJ3?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:55:46 GMT",
+          "source": "腾讯新闻",
+          "l1": []
+        },
+        {
+          "title": "茅台非标佣金抬到8% 经销商却难靠价差赚钱 - 同花顺财经",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0TDFtVG9KUlRxZTN4bUNGSFEyNmFKNTRyYXl6MENVdW5VZ1FoMjB5Vm82aFE4MTJKNktOMjN4NnBXeGtpQktTZEM2T0JzX1ozSXIyRXkyUDRYOGFLb082NA?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:40:28 GMT",
           "source": "同花顺财经",
           "l1": []
         },
         {
-          "title": "酒企分红年末密集落地 - 证券日报",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82eXRWU2N3VVlXVWUxcXp6X0lPandGTWloVWh4Q0dZTTBsVU9LdnFBOE4zN1hNVHRmLXJJUG5pazlwd285Sl9vZ0ZITnpYcjdyVmdMbUpiRTVmd0xkZkFxcFJlOHd1bi1mbXVhaTg5RTZWeXFBLVE?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 17:28:00 GMT",
-          "source": "证券日报",
+          "title": "茅台直销收入增458亿 合同负债却减59亿 - 同花顺财经",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oNHJaTzBfcHdXYWJ4cEdvejZQVkFDSzRjajRYaEJnQVdrTERQam1mck50ekpmTWNGQ3BHRGdNZnRUbTMwdk81UUFJQS1oUUdhS0J4NFR1U0lQRVRIaDFPdg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 05:20:29 GMT",
+          "source": "同花顺财经",
+          "l1": []
+        },
+        {
+          "title": "茅台创10个月新高，下半年累升33%，股价逼近1600元 提供者 Investing.com - 英为财情 Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5leGVuaTJwSWdzanBCdnRDdEZUMFBhUHNwQnRiNFNZZ083YUt3RFRyejNzX2stb0EyY0lRMFB6a0MxLU1fajgzUS1wV3RjVFRJUDVQRW55SXlwVEhZOFBtcWVQOWJoTkxFYjl5dC14TVo?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 08:26:00 GMT",
+          "source": "英为财情 Investing.com",
+          "l1": []
+        },
+        {
+          "title": "白酒乳制品一起红！食品饮料ETF招商(159843)标的指数涨超1% - Jiemian.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LLUtLaGF0NUxNS1h6c1F0UlkxSzBlUUdOcnZyNVBfZGYzVTZMMDE5dDQyRDhYSjVjdGlneFowUzlTNl8wMk1veW8zbjl4TmRVMU5oQ2VObXg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:56:15 GMT",
+          "source": "Jiemian.com",
+          "l1": []
+        },
+        {
+          "title": "湘酒新变量①丨名酒价格回落后，湖南宴席订单多了_热点 - 湖南红网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LQ3kyS2FRR2h2WHBLRU5NX2N0YUEwZnBRSEJZVS0xSW1ubEh3ZWcyUERjZ0JOOGt6WDZkV00xU2htUzhwTXFFdjd3NmVvMG1iR2prNDhTOC1sQ3Y0OXptTXNiYktUWTFI?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:24:57 GMT",
+          "source": "湖南红网",
+          "l1": []
+        },
+        {
+          "title": "白酒回撤69%深于上轮，补库反弹为何失效 - 同花顺财经",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xQlRTSzFjenl6ejItY25vMFEzNUU5eWRNY2xXRGl4WjYzbW9NRTV5dUlSN09zNjVHbDBFSEh1R1NpOUY1d3dlVmszekxUeEt4Q1p2V0xWSFpGcE5UX0FEeQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 03:40:28 GMT",
+          "source": "同花顺财经",
+          "l1": []
+        },
+        {
+          "title": "十个月新高 茅台股价重回“924”高位 高盛看好渠道改革 - 币界网",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNWQ0TjJ4U25EQkJmajBmV1JzTF9rczNRREVseTY1RWhGcE9fbU1PbzY1bndoQVVrS00yTldKY3YxWmViX0Q4OExQWGQ0SmJGY1E?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 06:20:00 GMT",
+          "source": "币界网",
+          "l1": []
+        },
+        {
+          "title": "茅台等头部酒企高喊“全面向C”，传统经销商正被边缘化？ - 21财经",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY0tzeXhrMmtvYUEyNERLWEh4NEdOdm5yZlA3OFZ6VjIxM3hnbS1UclEzQy1RUVNTQkRJbGEyN2Zoa2VIdkZjRFVfd2JDcFdEMEhCVmNtSFk3RlZmWnpQZVBmb2ZFRl85WTFMWG1meDZ0eUJoNzZJZVdubzZwNzRNZnRpRUQ3UXdGYncyMA?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 13:00:00 GMT",
+          "source": "21财经",
           "l1": []
         },
         {
@@ -1155,34 +1556,6 @@
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Qa2ZVVWtCR240YVVlelNFRnUxMTZZeUZmQVJiSFBXcGh5ZzBNelRUcFYyTHJDT0xHVmVFT2t2UHNfX0tWTHoyanZ6N0QxNVl0dy1nektIazVZR3FVZ2xiZV9zTFBjUUoyTkZjZXVkcWs0c1JwaHl0VlN0X054ZkU?oc=5",
           "pubDate": "Tue, 29 Dec 2026 03:57:00 GMT",
           "source": "新浪财经",
-          "l1": []
-        },
-        {
-          "title": "批价横盘一年 茅台卸掉预收款 五粮液靠费用硬推 - 同花顺财经",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VM0hlN29RdWVSdlRHMlJxbkZDVHNmVFYyOE9wWDNwMUFqdW9WQmN5THhOaklyb2ZkOE11Y0dEZjBrWnhvUEJuZ0paeC12Y0MtNWo2cFJzaEExUWZKcG5GRA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 22:29:41 GMT",
-          "source": "同花顺财经",
-          "l1": []
-        },
-        {
-          "title": "星球商业评论｜可能再也没有罚酒三杯了 - China Digital Times",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5feXYtelR6MGFCVVJJUUI5blF5ZEdJS01nbHhpbjBha2ZQbm9pQjU0R3RpUTh4REdWVWJOaHh5bW8yYlV1bTNkbDF6MUk3b2RWcDNoZmFUa0FzY19fcXc?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 18:30:24 GMT",
-          "source": "China Digital Times",
-          "l1": []
-        },
-        {
-          "title": "【BT财报瞬析】茅台酱香酒废除年度压货：合同改按季考核，费用直补真实开瓶_公司新闻 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KN0NpS0lDOW5td1F4Qkhxd0JIbjVnRXFHQ2VNZzU2RWVpMDFTVnVlN2ZnU1V0XzgtZUxjQ2RzcUk2eVdoZjNyTDRGenVzeHR0SmRqVE1ORlN4dnFIazAwLWhR?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:16:55 GMT",
-          "source": "证券之星",
-          "l1": []
-        },
-        {
-          "title": "茅台定调2027：经销商不再靠囤酒赚钱？ - BT财经",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfMVZielNxN2s0d1gzV2l4OVJWa1FsbkNMd2N1MWM2M3dibjR1Wmk1MjdiQlNCNmxqQjJSNURLWlNUNVFMQ05PTEo5bU50M0lWclJTVU54QjNhOC1Y?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:18:29 GMT",
-          "source": "BT财经",
           "l1": []
         }
       ],
@@ -1192,31 +1565,115 @@
       "ok": true,
       "items": [
         {
-          "title": "风过群山 | 泡泡玛特下山记 - 观点网",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hMEtFOHVZbTJUamRyRkRrVmIxZkpSV2N6amFGQUFhQW9qaS1zVjBmWTczSWpTeUxLVGcxMXV0ZzM5MHY1YUo0amdIcEtKSnZtU3dHNk9EUWpIaEpweGtyRW1n?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 14:55:31 GMT",
-          "source": "观点网",
+          "title": "泡泡玛特、瑞幸先后入局家电，消费品牌扎堆跨界家电赛道 - 新浪财经",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14R0g2TGhBbEtDQWlQME1oZFpNOHRqMzZEclRWMlZzY25MUWltM3NGaEN2UDM1dVhmc1VhaGJwdmR1a3pDaVJBd2Z2Tk5zQ2x5OGxFbzVYeHRqTEdqNDlkSXRGM2dkWDFlUzgwbnVQUjF3bmhJQ0FXWjdLamtlQTQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 06:07:57 GMT",
+          "source": "新浪财经",
           "l1": []
         },
         {
-          "title": "泡泡玛特的下一只羊 - ThePaper.cn",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tVnplaXE3WmlzZXVzVlpXa2JUTGlqS3d0em5ONkk5Q1d4bVFDOXFLTUp6U3NRblZpa29pd25TMU9Rb3hIcDFRS0l4Y2kxalV6MnZlenREZVZBbUM5WXhjRA?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:01:45 GMT",
+          "title": "过去一年，泡泡玛特八大变化 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVJFUUI1S3VLZWNNdlh6U2tURzZmUDdpUUtLSkROb1oyZUZnQ210SmYxYVZha0QzOExSV1ZXYkozdnNyZlhldVozc2Z2bFVXcC1mMjVLWEk2SGZvQzNRQVdHSWR4dkVibjdEWkxEZjN6Z0tjaWR0X0gxWGlfcmlkb2NYNVpTNUZldUVZSA?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 01:38:58 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "LABUBU热度下降，泡泡玛特怎么办？ - 网易新闻客户端",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KNmpXSmlWb014YXM0V3V5S2xZczdhRTFlWVZ1TERuY0pkb1JZblB0THdRZWc5Uk5xZGREN0VtN293WFJOblliOVFYOVNkUVFPV2pvRzVvZHRqVE9E?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:57:00 GMT",
+          "source": "网易新闻客户端",
+          "l1": []
+        },
+        {
+          "title": "2026年告别“躺赚”，潮玩开始失去惊喜的定价权｜年度盘点 - ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51ODdkZ2Q2NmlOdENiOERJUWpJd2FmNEI2c2dzUVJPZE9pQWR0ODZoYUlXT2tSakRnZ09LUUNJUVNYYjI0akVjVnQzQzN2bVdQcDZhaVhnWFZpTFEyTlpnSg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:06:15 GMT",
           "source": "ThePaper.cn",
           "l1": []
         },
         {
-          "title": "泡泡玛特12月28日斥资3880万港元回购股份 - 东方财富",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kMFlmXzh2d2Q4MVNacHUwaERxeFR4X1BjNU0wZGJyaHUxZnppZ29PM05ybVFLTmhZd3owYks1bXNjczFBbUQyS0F5YW1PQzhXTUFIZE84YnlDRDQwR2NsS1BNNHZfZw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:29:24 GMT",
+          "title": "泡泡玛特(09992.HK)昨回购28万股涉资逾3,959万元财经新闻Financial News - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaW5LZ3hxSXBZTF9sZFBILUtnUXVFNTJWbEN0ZGRHb3NSY2xaZGdkWDNQTnZ4ZHZpTXU4djBkelVCNzdsSExaTDJac0VnZVd0eENqcTRnT0kzYmo0WlN2NUxSMVlrMHVuclp5SHBfbHg2cmFWZTRoTHo4b2g3b0tGNGNkNko4dw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:20:00 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "LABUBU退潮 王宁把“运气”还给时间丨消费变局2026 - 21财经",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1czby1pOV9VdGIzUURXVTZ5MUMzOC1jd0Nyc295RzcyVzF4MHNnaU1RS0FsR1NWV1dNaXVwNm9FMndLYlpnRnZiOGFPYTktUkN4dUVsb2lNMmNKZXVUcG55U0Z2VWg5cmk5RkZlSl9ySXU0ZHkxTnBmQlNhSWxLakowNW9mLXA4eG15bg?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:58:00 GMT",
+          "source": "21财经",
+          "l1": []
+        },
+        {
+          "title": "Nike或与泡泡玛特合作推出2027年女足世界杯联名系列，瞄准中国年轻女性市场 - 虎嗅网",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TQTR5ZXJLMGs1bXZFVHVUdm5ZTTNsNk1HR0czcnp0OEVaM1ViTHBrSzFxUE9tdkxYRlU2MDJMUUg0QTJ0Z0ZGZ1JSV2FVY0FHSlFELQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:26:15 GMT",
+          "source": "虎嗅网",
+          "l1": []
+        },
+        {
+          "title": "泡泡玛特(09992)12月29日斥资约3959.31万港元回购28万股-证券之星 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpSkV2Q19HRXF0RzNicXRYTWVzaWNrRllEY1hWUkI5Z285bjBaN2VJXzNqa1dEWVpRVjdjSE5uMVY5M2hMRUtwYkJjT1ZFMy1pcWw1NmtDSEZzVVNkRWc?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:56:30 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "泡泡玛特(09992.HK)昨回购28万股 涉资逾3,959万元 - AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HRktNYXRqajJuNFg0LXd5c0pVQWRCVFZ4bHhBMGZoRmV2TGUycGhmY3FvVUhva1Fkc2JtYmw3REZLQVRXY3g0MHRSSl9kblc4eF83TkUyWkcxU0tuaE0yRFFMaGhPZ1EzaDVfTzFXSWY?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:20:00 GMT",
+          "source": "AASTOCKS.com",
+          "l1": []
+        },
+        {
+          "title": "白酒发力“开门红”动销，消费ETF汇添富(159928)指数收红！泡泡玛特涨近2%昨日再度回购，港股通消费ETF汇添富(159268)指数涨近1% - 东方财富",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kTUdPQVg1QThvb21PTDgxa3BORnZMaDZtQzA2SDhYVXRiamkzbFVwdGpEYlZQQmczZW9KbDR1Z0VtZ2FUR1NROWJkU1BlMUp4dm9tbkVNR0xqRUlFc2NBMkplS0JZdw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:25:26 GMT",
           "source": "东方财富",
           "l1": []
         },
         {
-          "title": "泡泡玛特三亚海岛奇遇主题日活动举行 潮玩IP赋能文旅融合新场景 - 中国新闻网",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQXRWZ21Pd1FnRGlQTjdidEtBRE9YclExUUw3REhOaE1CZzVYYnBOeDRkMjJXaE5xSVg4T2FuMW9sTVB0Y3JtbmdTV1BfdTBlR2NWNHZYZHBNNUo3RXdqYmVkUnNXWVVCelJucA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:40:00 GMT",
-          "source": "中国新闻网",
+          "title": "21评论丨从第五大道看中国品牌如何扎根海外-证券之星 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoTXdqMFdYcjFsSHdiUXdrdlJrZ2Y0eGlUalNjS0xmSnBVNGo2RWFDNWlmdDBRX1JQY08xeWY5TWxtc3NELWVKOWQ2VUxjU0dLT1o5R2k4cmRGRm1LS3c?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 23:21:56 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "12月29日恒生消费ETF景顺基金份额减少200万份，重仓股创科实业、泡泡玛特、百胜中国_基金提醒_雷达 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iUXRERnBJRUVTSTAwRHFRcnluekZlZ2N2b0owVjh1TkJ2MEFYdHVRSmg3NHgyU1JfQUlDMGljV2pZcUJhN2VKNlhwbHpCbksweVhodWdZWEJ4bHhTR2xyRmN3?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 22:46:18 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "潮玩悖论：IP 是业绩支柱，也是增长枷锁 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS192aVdZb0R0eGtHeUJLQ21Gc2FvZi00aE5BamFwZktNU3Ixbi1ndFIyTFBMVjRjMngxQ2pqX3BLUm9aSEI4QXNBR0xOdmQxUWRMcWRmanhoV2cwcXlvT2VrX3RXY3NHVExqZFRPSkZFUzM0Sk1oY0dBTkN1TjVSbzNUZUg5ejBo?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:34:21 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "传Nike将与泡泡玛特合作 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOckJjNnZscFQ5TndmSHdTakZTcTAwM1lPbXpobXc3Rm8wRHdLZVZ6c3hfdTRGb3h0cFJYR0prQm84VnBBeVFJWmNXQ1NRcV9jTm5aTkxzREtzZGIxd0tlU1pwY3Frd3I4TF9hVXMzeXVrOFRTQVhjS0VZWjduREQ0N2l5RVdkUThxaUNWcg?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:25:06 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "泡泡玛特斥资3959.31万港元回购28.00万股 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMWdRbkQtS0NyUkllelVPNDBpZlVSemlqN0l5WmFUQUVvb2tiSXlYenRZLXJFUE0yY1ltUC1qdjh5eW13UlAyT3Q2VFlSY3A3TVlBTWlWNll4UWxuc05raFJOd1lWQ2hqQm5QdDJRbUt6ejNNelVXd1otaHgwaS1XNXJjOFZZVkFV?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:07:11 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "春晚吉祥物的三只新羊，没能让喜羊羊登上热搜|王者荣耀|泡泡玛特|喜羊羊|春晚_新浪新闻 - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iTGNtZkthUWIwU1FRc3VIZUE3Rml3ZFd5X183M3dxd2pEWVQzNnVvRDFNaG9lVEJRRlZhNjJHZEoyUlNoMEhlTFZZcmJfaFVseXUwRHBlUC1QeTR1aTNZUlQzTQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:02:00 GMT",
+          "source": "新浪网",
           "l1": []
         },
         {
@@ -1227,65 +1684,79 @@
           "l1": []
         },
         {
-          "title": "泡泡玛特荣获 Universum 2026 大学生最具吸引力雇主奖项，获商科、 工科和理科学生认可 - 美通社",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WYmt0WGdaUU5vYnhjYjFTT25qaEJQaG1qUW1scEpNbHRVTVI5UGxGdHh1MllmbVlMU1NUcU15cW05ejZKaWdoV2Z6dnYwZHRqTEpOaG4wbw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:00:00 GMT",
-          "source": "美通社",
+          "title": "【视频】给闺蜜生日准备惊喜，和第二代海鸥一起去泡泡玛特开盲盒 - 汽车之家",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4WHFiX2ZlRThDNXN2UXZzZDhSeDJsUUV2MlllZ3Rld09FYTdhMk8tX3NUSW1LLXNtTEZFWU4zS21RMElabF9zRmkydDdVeEF4NzNJVXBnS3pMWE0?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:31:47 GMT",
+          "source": "汽车之家",
           "l1": []
         },
         {
-          "title": "潮玩还没完 在等下一个“AI+”爆款｜预见2027新动能 - 中金在线",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuWEhvNlBMVXdZbnBzNngwTE8teEhaTXgyZUJ3d1c0WnIwc01vYi1SNVBzQldfbXBKdExrNGhMc0VLZWxkMlhaUVJLOUMzcnowYWhuRWZtTkVtelFqWXVwelNMa29nVFFpVEE?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 05:20:13 GMT",
-          "source": "中金在线",
-          "l1": []
-        },
-        {
-          "title": "泡泡玛特城市乐园“POP LAND奇遇焕新”入选2026“文旅好品牌”企业案例 - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekxjLVJBcmd3dzVPUmFTaGh5VDFJRWJTdlZPZ1JkcjMxY2RkTGJJZ2RzMjVnS0VyejJlUUhqUXpMa1dMXzFfaGtyMkxoOUxfOEE?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:00:35 GMT",
-          "source": "凤凰网",
-          "l1": []
-        },
-        {
-          "title": "泡泡玛特(09992.HK)周一斥约3,882万元回购28万股财经新闻Financial News - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUF2RUpQbGZyM0VELVNKdi03RnZGY3dwMEJDWTFwNVA3YXdCZlEyUUNuNnBtZmFtUXlxWV9VYjdHN3VBVjhWSDZWM2toc05POXR6cUZKWVdsSWt6Ym1wdFBPMGxzVlg5WDF1WTUzMVlCVmgtTUZfX1pWRTVMdFFRMnFlZ3kzdw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:32:00 GMT",
-          "source": "AASTOCKS.com",
-          "l1": []
-        },
-        {
-          "title": "泡泡玛特(09992)12月28日斥资3882.26万港元回购28万股_经济时评_财经 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWmZDbENadkNncHk4Si1EbkMySHRrNEE0bWZiWHV3NVZjQ0Z1UnVXMUxLN3llT0tla2swWmdzZUh4alEtYk5yN0o2eEF5WEZCVHM0NzY3ekVNblBkOGlwaw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:28:25 GMT",
-          "source": "证券之星",
-          "l1": []
-        },
-        {
-          "title": "泡泡玛特12月28日回购28万股 涉资约3882.26万港元 - 观点网",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vWTNPUlRqbGREMVA3LXBnN0ZtMXphOE5JdFZpUU5HMEdUQjNhMU1heXpibHhuV2NScThOaFAtT2hlb1prZ3dkRjB2QzdycUduTFVmSkNnYXZCMVpFb3dDWEx3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:34:59 GMT",
-          "source": "观点网",
-          "l1": []
-        },
-        {
-          "title": "千年商都添新喜，广州将作为2027 羊年春晚分会场|春晚|广东广州|分会场_新浪新闻 - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KZmltMFg1aWp2bDRRRGR3MkJrU3hDalJiQkdJbDMwV3VXUGowY3NFeDNURE5senBmdGYxdTloZWVDVmJJcGxONlJSTi1yMFRDMXRtUUU3WnBaeHhXemp4YlZ6MA?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 07:43:00 GMT",
+          "title": "新浪网· - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PRUQ0cExjZ1kzVlBhNnRxMG9HR2plRDhfR0N1VkR5cmpEVWphRTRYSVQ0Q3RiMUQ3WlJhTjZjUUtIZ0pNYUtXNmJnTlRER0UxaWhvMlpyX2g1QlRYSWVKWTZjaw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:38:00 GMT",
           "source": "新浪网",
           "l1": []
         },
         {
-          "title": "泡泡玛特(09992.HK)12月28日回购28.00万股，耗资3882.26万港元 - 东方财富",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYenoyMmVyc0ZHc2NZWkZMT0g0NmVpWElQUHNiTGFZb1g0T2l4amQzTDYxeGtYMi1EaGRCRFpYX1hOSlhXRW9pNGlpS2twb0hqdl9iZ0Q5S0tHbnUxNjFwWDhZSjZpdw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:36:05 GMT",
-          "source": "东方财富",
+          "title": "12月29日港股家庭电器及用品行业沽空数据盘点，泡泡玛特、美的集团、创科实业沽空金额位居行业前三-证券之星 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iZ0xSQ2Fva2tTZm1PQVFMbWY0d3FSSEtlNllMeEQ4TmlPaElSVDFsMUtudFVJQTB5Q2ZqTHZWTG5iLWk0X2c1aWtnaFh3eW4wMndMRWZ1ODV4Q0p6SlE?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:04:07 GMT",
+          "source": "证券之星",
           "l1": []
         },
         {
-          "title": "期待！FH：耐克将与泡泡玛特合作，推出中国女足联名鞋服 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczFuZWVMbEFkRXZPSDM0WTRxX3dmMlc4cVpvTFo2UkhQNU55YWZDUzhNN0ZuME83UVl6ZG1DMjRsdHd4b2dURmtWbVpsU3lqM2ZOTDBxc1pNcDBuRlcxbkE1WWQ5MEtnQW9peUJ5S19CXzkweWlXQVl2QkdNUXpNeS02cVoySmVV?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 06:12:28 GMT",
+          "title": "刚刚，段永平再谈茅台！_研究员专栏 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tZWhSc3ZZVVU1ZFFnSXdLbDhwc29sbVF5OGhJNVRKUnpOQkJuOTFLU21WVW9peXMzYkJtWlZjOTJod2VaZTBEQjVsVVE3bmZTUG5WNzNydU4wdFJSUjJQdA?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:35:15 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "泡泡玛特（09992.HK）回购28万股 涉资3959.31万港元 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUtjNldMYmFiZ1N3TVJzTmF4N3AwTlo1MHpBWlluS01pbHd5WWZ4OHJ3b1VueGVveTVhbnVCLVNXdU8wNkRmWERmejRha0M4b19JaGZ4SkdEaC1aSE1Ga0ctT1RqejVMRjZRSlUzb2p0dzN6eW1WODIwZlpicHF0aWNLdGFhLXdzV0FIWjJYTTU1NUFJWk93ZkR6bG03ajhoWnJjcktVZWNBM2JW?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:04:33 GMT",
+          "source": "Moomoo",
+          "l1": []
+        },
+        {
+          "title": "培育激发内需潜力：春晚牵手潮玩IP拓展节庆消费新空间 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUdEY3B1QjdoNlIxN0hJTVhodjIzREE1X1huS1RNbDNoN19KVklMN3dCMS1paDZFLVBwSjU5Zngxcmhsb1ZyNXk2Tk5RWV82ZEEwYkw1ci1EMk1DVzhXYm40cWpNcEVUamJsT1RtTmFYTHR5QUZqSDl5TVE5UnV3bHJxSFZYU3RPU2lKUg?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 14:36:40 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "潮玩还没完，在等下一个“AI+”爆款｜预见2027新动能 - www.fsonline.com.cn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd3FVemNVMU1DN0thRXZXMGhOZHF4ZlZGODVkZThOY2ZMSFJ1SjRoc1I5YjNRb25naDR4LVFRTWYwUW9tZDZKNTBJRjBNQjBhTGE1UTVoWEZ1ZWM0WE9INGgxdVV3dFJSNnBWVHJzM3lEN0J6TDlkUktUR1cxOFgyeG5XTEJXU1Iw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 03:28:00 GMT",
+          "source": "www.fsonline.com.cn",
+          "l1": []
+        },
+        {
+          "title": "固生堂(02273)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94SmZxNXAtd3JBb2V2RldCN0gwdS1OOHpxRDhKVy1aOUY2aFl1UW9oZE05QTlJbUMxVWpsZHo1NXluN2F0?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 17:41:41 GMT",
+          "source": "雪球",
+          "l1": []
+        },
+        {
+          "title": "数量有限！2027跨年元旦免费红包封面汇总 - 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CY21leWFTZGxEQmhSNmN5UnNTUmZuUlJTcFlYekExdU1UWDFDMU5xa0swSW9KcU9GRDFnNmhnd0JzMk51NU1WZlBuTWo?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 03:46:57 GMT",
+          "source": "凤凰网",
+          "l1": []
+        },
+        {
+          "title": "免费领取！2027羊年微信红包封面来了！领取入口 - 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GR0ZBVHA5R282WjBQRTJyQU5hRXlydmo0eEt0YV9aX0hGYUNzeldncWdwSzBUTno5SlBMcHJ6aDFmSEJuNFpXc0g3Y04?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:06:00 GMT",
+          "source": "凤凰网",
+          "l1": []
+        },
+        {
+          "title": "泡泡玛特(09992.HK)12月29日斥资约3959.31万港元回购28万股 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVRTZVJYUmpwRU9aVE54LXhONDE1d0E3R1lQSjNUZ0YwTWg3M1BaNlVEemRUbU5GU3ZJREdoTTNUaDV2alBDTjg2cTBBUUE3M2ZiZXkyQTE1WWJTX0JrYXRtazZhX2p5dmNFWnRldXlUZ2FlR2NCcFFmUUZVVGpkamhqdnNvSldNOV9kNg?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:00:53 GMT",
           "source": "搜狐网",
           "l1": []
         },
@@ -1297,129 +1768,31 @@
           "l1": []
         },
         {
-          "title": "西安泡泡玛特、瑞幸、达美乐兼职招聘来了 - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81TGRPSjgtNl9ZV1FtTWEwS0RsdE1sM0xlcnFQbjF4bzRrY2VCNnhRR3FiQl9Ba0RfRVdpTDdJSTFQRC1jY2ZkYkdMODU?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:59:00 GMT",
-          "source": "凤凰网",
-          "l1": []
-        },
-        {
-          "title": "从双塔到小蛮腰，四地春晚分会场把年味写进风景里|春晚|太原|南昌|广州_新浪新闻 - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1faW5kM3pudXpiWFNISDdsUEN5OGpKY2JYWUF0MVFka2FBVVN6MXJKd3lVUFljLUhoNXpaNHJOSFJpQ2NET2F1U1BEcDRHTW1QSFNqelQ4ZXlfMFEyUmNFMjl6bw?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 07:38:00 GMT",
+          "title": "千年商都添新喜，广州将作为2027 羊年春晚分会场|春晚|广东广州|分会场_新浪新闻 - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KZmltMFg1aWp2bDRRRGR3MkJrU3hDalJiQkdJbDMwV3VXUGowY3NFeDNURE5senBmdGYxdTloZWVDVmJJcGxONlJSTi1yMFRDMXRtUUU3WnBaeHhXemp4YlZ6MA?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:43:00 GMT",
           "source": "新浪网",
           "l1": []
         },
         {
-          "title": "有这样一张萌萌的小圆脸回归北京再看就把你一袋子提走了 #梁伟铿##能量补给[超话]# ​ - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54d1VrY3EwRktkczU5ZEdzSE9tMXltcXNmMWlrTXQ5TUhKeG4td29WUnpxOF9Edy1nRkRNbWxwS2xYdzZ0aDUtLWxNb3pEY2NibUEyTzliZUk2amdiaTFILS1jMA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 14:30:00 GMT",
-          "source": "新浪网",
-          "l1": []
-        },
-        {
-          "title": "12月28日港股家庭电器及用品行业沽空数据盘点，泡泡玛特、创科实业、美的集团沽空金额位居行业前三-证券之星 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QSjhEV0JWZkxCZDhJQmhGalZVMGdvYUNWMlVLVFZiRUYyMWIxeFdEaWQ5czcxSTVwZnNZUElWdlVkVE5QSlZQZXl1ZE5fYTlDeVZPRjZlU3pOSnRqRVE?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:04:37 GMT",
-          "source": "证券之星",
-          "l1": []
-        },
-        {
-          "title": "据港交所公告，泡泡玛特(09992.HK)12月28日斥资3880万港元回购股份。 - 富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzVFOUNWMjQ2M1NpSTlkVnpSN2c4eGtncmNmX2l5eTc0VnJiaFJIWTFIVjBYWlZnS3dHYnFvaWs2SjBTVFdfM1AyRW5zS3d2eUtUSlhfc01BR3ltZlZrSm81NnJKSERkOEowTFg4aHZ5N2ZXN2VQWjAzc195NFpfMDdJLUdYR2JwZHJVXzV6Tk5oMTJadkFvNjBnSEVtY1pBcGo4?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:05:04 GMT",
-          "source": "富途牛牛",
-          "l1": []
-        },
-        {
-          "title": "免费领取！2027羊年新一波微信红包封面来啦！领取入口 - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tZkZEdVluTXkzTlpOc2lBWTNsNlRfODBBdlh6M19iakVhcTNjSU1KdktleXVjMVhVdFBnakZ6dE9jUU1qUmlCQldkOFI?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:00:00 GMT",
-          "source": "凤凰网",
-          "l1": []
-        },
-        {
-          "title": "2027跨年元旦红包封面第二期！免费领取入口 - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4ZndCQTJOa2QtR3hndlJmVGd5MWREN0sxbExXbm9oLTA0MTh5eThIeUZHWmR0M0pxeC1rc1RZYnFWZ0dSUjJvRTVJVFY?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:30:07 GMT",
-          "source": "凤凰网",
-          "l1": []
-        },
-        {
-          "title": "免费领取！2027羊年微信红包封面来啦（第二波）！领取入口 - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKRDM4b2Z4YUV5X04wakNNbFJsQXF5dVhHdTdrZmh1U0dwMmRydmtNZjI2Q3FoRzAxTHBZQ3VQYnJpbEpwSlp0TFN6Q20?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 08:01:25 GMT",
-          "source": "凤凰网",
-          "l1": []
-        },
-        {
-          "title": "托小野和花椒的福，提前享受假期。 ​​​ 有孩子真是太好啦！ ​ - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqZW5oaDRaNERlMENoYkNXUzhZVGNubWRwWkV0cUVQM3ZCUHdua0w1UFJFSDBIQ1pHRElCZ1ZURnlzb05SZmZhQTRjV0RWdHFQYzJ5T3U3R3V1c3VpSHNaMUJjVQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 05:26:00 GMT",
-          "source": "新浪网",
-          "l1": []
-        },
-        {
-          "title": "泡泡玛特(09992.HK)发布公告，于2026年12月28日斥资3882.26万港元回购28万股 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXIwU0gtN1N1djlmRHp6RlBsVXVETDR0TGpEdWM0NGdIOXZVaC1QSENHT2tBY3NvTzIzRGdoZXhoempGNFF0dGtUSzVCQ1M2TGoxUFVucURlRzJmVnFheHFYNzd2X0VrY0hDT2VMTGUwaTU0NEVRVFRtdXZOMjRWVnJ0elh4NTF2eWxGYg?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:44:45 GMT",
+          "title": "期待！FH：耐克将与泡泡玛特合作，推出中国女足联名鞋服 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczFuZWVMbEFkRXZPSDM0WTRxX3dmMlc4cVpvTFo2UkhQNU55YWZDUzhNN0ZuME83UVl6ZG1DMjRsdHd4b2dURmtWbVpsU3lqM2ZOTDBxc1pNcDBuRlcxbkE1WWQ5MEtnQW9peUJ5S19CXzkweWlXQVl2QkdNUXpNeS02cVoySmVV?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 06:12:28 GMT",
           "source": "搜狐网",
           "l1": []
         },
         {
-          "title": "固生堂(02273)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94SmZxNXAtd3JBb2V2RldCN0gwdS1OOHpxRDhKVy1aOUY2aFl1UW9oZE05QTlJbUMxVWpsZHo1NXluN2F0?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:40:40 GMT",
-          "source": "雪球",
-          "l1": []
-        },
-        {
-          "title": "Maje x POP MART联名系列｜舍弃浮夸印花：法式优雅与MOLLY 碰撞 - 香港01",
-          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNVjJtamFCU1F2cXZDbjl6TTZackdIUkxZUjh5N3k3cWJtakdPakdfVzhMNU04cEhwRTk0QmRmbUhud3ktMVFKRnNGZUFBU3A2eDJGaXgzTFhMejg4MXFIeUJ4N3hRNmJTR1pyU2d1Wm9pdkJhZkwyR3lWaHlwUE5NVkdjc2g2cEEtWldqZmJKMzItRC10NHJoSFdubVpoZ1dRd0ZxZHM2N29PVWRZU3BmRDVldGVZMDNya211OVFSczZrSzJHcVZKTTlDNmdnWWs4aWJILXdqNGd2VzBNazZidUxwcWlQR0FZQjhKcGlJVnMtVU55Y2wwNmU4c05CeGJ3M19XMXdkUy12ZUh6OXZLRkxKc2d3YVh3dEJtWWdJOWlsUElQdi1PZnFhZnVEWkJYU2ZZakdpRG5MLUtlQWNXd0JxMEgzV1g5RTJ1TzBGZkZtak5pczNFZjlLN3VTZVE0S2hiVQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:00:00 GMT",
-          "source": "香港01",
-          "l1": []
-        },
-        {
-          "title": "美中文化交流2026足迹：《给阿嬷的情书》纽约展映、舞剧《花木兰》亮相林肯中心…… - Arizona Chinese News",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0JEUzByM0FXdzc4NWhxTTIzekNkRWZSdXZpcWJQRjNGc3VQd2Zya24yenJaS3htYXZRTmM4ZUhjelo3RkstWGZTR25sNF93Q2lld3Y0eC1wWXB4alN6RUVfekJ5Ui1jVWxEOEVDdlRncDAzT2VaVVd2b0w4U3J3TWtjXzlyV2hvRjZkVA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 07:44:13 GMT",
-          "source": "Arizona Chinese News",
-          "l1": []
-        },
-        {
-          "title": "Labubu 财经 123 - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHA3T3cydDFFX1RLNVBrc0VneUZYcHNwVWQ0Ni1aQnp6STlSR1Q2dFFWdWxFcFlJQXYxa08tN3FPblNRaFNHSFVBMEowcHpGNlc3T2lYTXljREpOd2hLWThGMnd4RFBYeGpLdWtUc3pwaGhqUnlzOE5leW54Zld5NmJmRQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:53:15 GMT",
-          "source": "Moomoo",
-          "l1": []
-        },
-        {
-          "title": "联名款是不是炒作？限量神话破灭与溢价真相，3条标准看清谁在圈钱+FAQ - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hT1dUTXZWbDBudmdHZ2xZQ0dJMWx2NTZ3ZDVITkVzTmRhNVNpMmRFbWhlVkZMYmZsMC0tMENVbURmOThxS1lBazQxam11UlNkZ0pHeGgwcXJmZjM0RktRd1MwNzdXMFV5Rmc?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 04:18:00 GMT",
+          "title": "2027羊年春晚分会场✅ 山西太原、江西南昌、甘肃敦煌、广东广州 #春晚##羊年春晚# #2027春晚分会场发布# ​ - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wVUdCQUdrSHBWU3hNNjRoOGNjVTBXUFhQelZXbmtFby1kcGtSS2d2djluT001cENPR1lQZm5SSlJpU19jU0wtc2RZWmlqRVN1S0FFand2Uk1Ud0UzWFBxNVJOMA?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:25:00 GMT",
           "source": "新浪网",
           "l1": []
         },
         {
-          "title": "当潮玩不再“造富”，2027玩具行业靠什么继续增长？ - 母婴行业观察",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MX2RiNkJkcl94bzc1RlhMenl1WjZfYTlHWVl2a01fR29Gby1RM0VkTDdyOGREcHlaM3NIS1FENmppTzdPRTZFNjdiRGpQcC1FZkE?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:56:00 GMT",
-          "source": "母婴行业观察",
-          "l1": []
-        },
-        {
-          "title": "今年北京东城社会消费品零售总额预计突破1700亿元_中新社_北京分社 - 北京新闻",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02U0FISDhNRHBqRktyc25xWldGaFAwZUNvOWZ4cFlxTVl0RDdCc3p5MHJQcjM0V0MxSDFQS1VwbUY0WURHdFAySnozYnZrQld5Q0lTUEo2aEdSWjNqVnloQkY3bHN4bFpFakE?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 09:59:00 GMT",
-          "source": "北京新闻",
-          "l1": []
-        },
-        {
-          "title": "中金：入境消费进入景气上行期中国消费产业迈入品牌全球化新阶段_券商最新研判 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtSnVmeTdoU3JLbmZYelRhZk0xOXY3dThQd0MwTHp5RE4xLU5KeVd4djBleTVkUmtDZDYzRzVnQ3RUbEUxYkc0Q0ZJQTNKR01BOUtUclRyRTR2OF9rbVl6TklR?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:13:41 GMT",
-          "source": "证券之星",
+          "title": "我就这样变脸LABUBU： 陈泽 迪士尼在逃公主 直播切片 - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CdVNtdjVuWktqeExuaE1UM1VDM1JfRlVfR2owZU40VWt0clZySHJ2YUhVNk50dEY0TGJLT05nSTZrdXVJM0xiOHd1aGpiZXdmTThFODJCSVpMZFdkcHVVUzg4dUNWMFlRQlJGZHN2RTQ3MW8?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 12:25:58 GMT",
+          "source": "新浪网",
           "l1": []
         }
       ],
@@ -1429,6 +1802,48 @@
       "ok": true,
       "items": [
         {
+          "title": "中概股多数下跌，纳斯达克中国金龙指数跌2.77% - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdmdIVC1qREVzNUpENXNJNzVQOEliZ2l4QzFnWjVPVTlLMWFrTnpuVWhhT001eDdUUWUwLXNQZXZGa0Z6NW14SmR3VkZDdVBtXzRHX3FyTWdyT1N1eGlwdE5Jek5Xa3hrVUVGQmFNUmUyVl9ic1FHRGZVczFhWkdlWGFCTQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 01:18:00 GMT",
+          "source": "新浪网",
+          "l1": []
+        },
+        {
+          "title": "激光雷达模拟前端：TI、EPC和ADI守着，禾赛与速腾自研ASIC把价格压到200美元 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0hwTHdnZzdPcWRYc0JLQVpkN09sMDN2X3BXbDFzUzVjQWt1aXV2X3VnSWdYZFFyR2lvRGJrYmlHYmtsU1FWc0NEeW9sWWtIb0FSMjYzNE9GOFZieVk2VjRUcl94VEU2eGtydnFoMFRDWTh2MFp0M3gwOGNUVmxkTVRtMGFkRlhW?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:04:22 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "美国国防部将长鑫存储移出“1260H清单” - 安全内参",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zYnR3YUl0WU9ZcUFVZC02UWxmcUJQZ1hrLThOdkNtQTVId0R2cWpiTldKVlRpOEw5dFlzSU9jVmRYMl9ERHd4M3VvdEdxQQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:25:03 GMT",
+          "source": "安全内参",
+          "l1": []
+        },
+        {
+          "title": "理想汽车禾赛入股无限镜元 - www.itsdw.cn",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nWHA5R3JxVlJmZ0I3UnlTalJUeFltbmtpYjFTcEdnVURncHJpd2Q0NldlNGVxTlF1Sm1yNDZoZmh2dWwwNmxqeVRIWTM?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:48:00 GMT",
+          "source": "www.itsdw.cn",
+          "l1": []
+        },
+        {
+          "title": "长鑫被美移出1260H清单，美光、海力士盘前应声大跌逾4% - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNk1iaUJ1ZFlFMGRCTG5KaW9YQ0xXSHVpU0J2TFFvcGJ3X3NteURPOVN4MmNwRk83TjNKNmR2bjNEbTdYV2tsaXhPTUtFNGRCVjNPQ01DS1MxV09iUFVfanhB?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:03:13 GMT",
+          "source": "证券之星",
+          "l1": []
+        },
+        {
+          "title": "美国将长鑫存储移出“黑名单” - 旅日侨网",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhVbVJEYkdaNkduYXhFV1NSTmxJY2czYzBEdFp6WnlrQzRDLVVWZHAydHFjOWVWSnFoNjk3VDFhM0JXS3o1UVl3WHJydmJxdXkwdkpOQUFXVlZRZ2g3bzN2NzlxSTliTExWa3VvOHlZWmh4SnNGd2JEOHZZbzRSc3AxQVhrM0ZHWnc?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 02:42:58 GMT",
+          "source": "旅日侨网",
+          "l1": []
+        },
+        {
           "title": "长鑫被移出美“涉军名单”，美光跌了 - 观察者网",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByX2c0S0Zpdy04N0NlN0JqSmFKZEE3OEprNmRHbkR4Mzc3a1BTNkhQN2p6eVFJT29ydEYwaG1rVzd0am9XSUdKdkVKVHlwTW9JMjFUdkFYSF9uUzZEMnRaUzBuWFU?oc=5",
           "pubDate": "Tue, 29 Dec 2026 06:43:00 GMT",
@@ -1436,59 +1851,73 @@
           "l1": []
         },
         {
-          "title": "美国国防部决定将长鑫存储移出“中国军事企业”名单 - 新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bGZMYkF1LW5pM2FtMzk2UVh5eXQ1cVpIdVMyczcxQ2dpSEExSTY3SU41WTIzeHM0VjVyWmRCbzM3eGh5LW9naFktMXZZVmpUbExjRGZ2elE3RjNQMnVLY2ppMV9ibGZ2ckFWMzBqZ3hCZHc0LWc?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 03:00:23 GMT",
-          "source": "新浪财经",
+          "title": "长鑫存储被移出1260H名单：禾赛案裁决成关键依据 - 凤凰网科技",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HU0VrcXpwLTJDT3pGSU96NEhEdEhGWUU1aVlzd0hxTWhZekotTDRNc2VpYy10UDB2S1RBMXMwMFZRQWNZNy1rci1Td2M?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:22:27 GMT",
+          "source": "凤凰网科技",
           "l1": []
         },
         {
-          "title": "全球第四大DRAM厂“半解禁”，长鑫存储被美国国防部移出清单_商业评论_财经 - 证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqbjVXSFlOQmlGa05Ra3pZR2hzdDhiSGNVM25xYUFQYThUckFOTXBRXzJ3VnNxZXZCZkpTMk9WSzdRc1g1dVBZcGRWT1N0cUU3VDU0ZUpTUmVQc2s5TGc3OQ?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 06:33:07 GMT",
-          "source": "证券之星",
-          "l1": []
-        },
-        {
-          "title": "长鑫存储获美国防部剔出军工企业黑名单财经新闻Financial News - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkl2Unl6UFA0dmo3U1U1ZkRBbUpDckdtN0tqV1ZuUHRMVkMtcUQxaVBsRnd2V3g3dWR3R2dwMFJWdG9leXJ6eHhfNVZ0Z0otdlJIRzBfdG0xQ1FVUm1QLTBjQ3J6ZW5RNXJhcEtSMjhCOEpyRUxta21kbzhSZTcybU1ob1UwUQ?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:49:00 GMT",
-          "source": "AASTOCKS.com",
-          "l1": []
-        },
-        {
-          "title": "长鑫存储被美国移出1260H“黑名单” 合规与声誉风险降低 - 中华网新闻",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zMkxkdUhjYkpHSTBXQU5pMW94M3dmbGFOTVpRVWgxWjI2eHViSzFhdms5a1dMRmJVWF8ya3VCSE04OUN1WERmWnlqTzFjemlGeFJUX3ZZNGJCWTVJNllldDZzSXNKYWk0R2xlRFlSU0g?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:49:24 GMT",
-          "source": "中华网新闻",
-          "l1": []
-        },
-        {
-          "title": "Seeds | 禾赛、理想都投了，MirroS完成天使+轮融资 - 盖世汽车社区",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOWhuUVFLLVgzeHM2SzFtOV9sMlR3UlJNQ1RDVWZ5T3E4ejVzY3BEc1hMaUVlODZmT0ZXQ3ZHdndiQU9sR2dkZUpKXy1wNGJL?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:30:06 GMT",
-          "source": "盖世汽车社区",
-          "l1": []
-        },
-        {
-          "title": "财经网科技 - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GNnZ4dlAyY0l1elhHdmtXSVpadUJFSlZzdzV0aFl3dEFYdnJGQU5Rc1B3SWhvbzRqZ2tPQ01SQnlYQzByNXV3OVdYRnVYSjB0X1RDS2VnWHZ3WUI0b2lrRmRVZw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 08:17:00 GMT",
-          "source": "新浪网",
-          "l1": []
-        },
-        {
-          "title": "刚刚，长鑫存储被移出“黑名单”！ - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEJ6WkRUZ285bF9TemlZUkZqQzlEVlQwM0kwNFU1dHZ2SjdhWEEyakhwSkJCRXNjM082b0V3WTgzbzBRTnhOSUhKYWd5STBtbUNKWHRvZTJJZE01RVpJQzJUS3M3Q3pEalBjSWI4dU5zYnQzYkVfaEIxOHNlZUNER0UySkVLdG1pN1hsUQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 22:39:00 GMT",
+          "title": "程序性的让步——长鑫存储被移出1260H清单的法律逻辑 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFNpb0lVdjJsaUlfVVRpTGJTdkhIWGp5OEtUTUxlNzNvb1JIWTZDSXpXR3VaT3JVdWJ3YTZSTTFVdzBhTDg0ZWZvWGltY0JjdU5Wcm1LdUpCV19rUzJiNW1mTVJqM19fZDRMOHNqR0ZhN3FreDZ5N1R3Sm1zRkItcDFkcW5sZlg4QWVYNA?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:21:05 GMT",
           "source": "搜狐网",
           "l1": []
         },
         {
-          "title": "MirroS获超亿美元投资，押注Coding重构物理AI - 投资界",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14NTk2Um5KY3JMVFhYOFU3NFpkR1I3akw1Z0EwdVBFV2RJOWlDUHpIUzVLY2dENmJwUVN2cGRnazZjS1BjdTJUWnh1bEM3U2JWWHdILXdB?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 05:21:00 GMT",
-          "source": "投资界",
+          "title": "全球第四大DRAM厂“半解禁”，长鑫存储被美国国防部移出清单 - ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzS09ZTkh3cWdXbnAtXy1vY3NqZzAxNXpJWW1ta2FqZ2xrOGJrbWFyWjk2UzJPUWRCeFdmNXcxSlRPWmF6elM2d0hJaHk1Mkx2LUl3V00zZkRydjhpVldFWg?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:39:00 GMT",
+          "source": "ThePaper.cn",
+          "l1": []
+        },
+        {
+          "title": "五角大楼将中国存储芯片巨头移出“涉军”名单 - 新浪财经",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sNC1LaFRtdFRtWk1qOEgweXNiTlpkNWFDaTcyVTNab0kzQ1pJdDAwRGZhSS1ST1lPNGhMc0RvSEZuMElvWlM2Q0VCeGRiRFF2cWZ1TFNrbVVocHlKZFAzRzVzVTRpcHBtcmlNa28xSkFJLU90cGp3Yw?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 00:10:53 GMT",
+          "source": "新浪财经",
+          "l1": []
+        },
+        {
+          "title": "长鑫存储，抗争两年！ - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0YwRHBIWkVKLW5ScVREd2lBNG9GXy1GWTc4amtCT0tqZ1BlTF9pRlNCUE56NkpXcFZtdWJvamw2bTRBVnJNSzJ6eFdqTXZMQWRqbUVqX04tMlUxY1F4VUpSNDJqVXp1SmllaHJTcWpSTktUNVNfdlZjQXFXZm5lNUFtaVZlT1hHZGplbQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 15:09:00 GMT",
+          "source": "搜狐网",
+          "l1": []
+        },
+        {
+          "title": "五角大楼将长鑫存储从中国军事企业清单中移除 - Envanter Medya",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXFxMGZUV2RpYmNKZVlySHpTWllHNVNTQUZaX1NxakJURDFVZHZFc0ozSW5wZXRZeTJpaDFjVzVBS2hnVUNhZzJ2Vk5tRl9vWHJWNjFaQmVRQkxGZVdUQm9XR09Uc1lySEtONXVTeFpXZ2tvVGhGdjBYbjlra19rVVhmZlAzbExFVXNEQ09HSQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 16:26:37 GMT",
+          "source": "Envanter Medya",
+          "l1": []
+        },
+        {
+          "title": "长鑫被美移出清单折射中国科技企业出海必修课 - 风闻",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44UnRfVmpIcHAzRHRRaWhZbnpwVE40bnRnaVRidTduQWQ4NnkyZFB2UHNVTTRSUXJiTjdTaE13S0FCUjRVT3dkX3RlX1AwLXo0YkhGM1NPY3NGR1U?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 07:42:53 GMT",
+          "source": "风闻",
+          "l1": []
+        },
+        {
+          "title": "中国芯片企业长鑫存储被美移出涉军名单 有哪些原因？ - www.hkcna.hk",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PUmpfNEtJMUFVYmpoWFY4Q2piQ3lWOC1Cb3RLQUEtRDNzcElQWXJ1OGhHRWhzNVhmREFMeTJORVBmZWF0OG9uX1Y3a05ZQzZsX2ZoLUtmdnk1WmVaaE1mOVhuYk51b0pFSzBrcTRqbw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:48:00 GMT",
+          "source": "www.hkcna.hk",
+          "l1": []
+        },
+        {
+          "title": "白线日报｜美国将长鑫存储移出军事企业名单，美国商品贸易逆差创历史新高 - 吴说",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGllNEs1b1pocDhTbXJRWmlfLWJ6WTBFenJxaExVSFF6QUhQV2NoODNqRXNHUUtIc0VUMW9CSFFnTFhWbWNpWU5BZ0dOQlpkQjJtZnlwUFZVcHN1VXJGT3U1anNoSTJiZlJjejJlbTFuQ1BaR05odVctaFkxaW9CSGJnUTRzSHFZaXRSbWVycG40b3M2X3ItQldQbEVLNHNlY2QzV3ZhQkV1SGwzQzZ3Qg?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 11:50:00 GMT",
+          "source": "吴说",
+          "l1": []
+        },
+        {
+          "title": "长鑫存储抗辩奏效？ 美国移除涉军企黑名单 - 诗华日报",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEdnExNTFlYVRfcXg3aGl5RVRSd19KekJ1b3ZGSzlmdHlCaXlaUVFVS3hTZHB6SXdLMmNFN2lmZnNHQzM5UGhMN0NlaUZ4Zw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 05:10:39 GMT",
+          "source": "诗华日报",
           "l1": []
         },
         {
@@ -1499,156 +1928,9 @@
           "l1": []
         },
         {
-          "title": "刚刚，长鑫存储被美国移出1260H名单！ - 手机网易网",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WUkQybHdjUGtSOGtJSUZoOWdLTlAzREhtem1vSk9yVUp4bVBsWmc5dkkwY25OZ3NkeHFiUmJqZDBvMHhaeVJnT2l4cnhzV3EzS0JWNlJmRk5WdEdKQzNXaGhB?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 15:36:21 GMT",
-          "source": "手机网易网",
-          "l1": []
-        },
-        {
-          "title": "美国国防部将长鑫存储剔出黑名单 - TVB",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPemJoTFY5VWRFWTlsbnp6cjVZb3JEQ24zTHQ5Y3RGcGFOaVA1bEpENWlLcFJKQmxOd0V3VnNQNl9zYWV3VEIxT0VOU1VSejE0SjhlTzQ4MFBFelRZR1F6eGR1M2V6ZF9JUWxmUmQ0bkZfQTZfenlQNnJYRVlpUFpnTTZoMy1nM19UQUxDMFM5VUdLd19ZdXFKOTk1Si1IX3AweTNia01ZazBDUlF2bjQ4ZXNmY09sa2lCSUI3dWZBcm90Unh3ZU0yeHJIYkN1Vml2alJJdzNDdERMS2ZVazBHNXVhdnRNZnZ2Z3dsTGx3ZUtDU3Q3eHA0S2w1dw?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:21:00 GMT",
-          "source": "TVB",
-          "l1": []
-        },
-        {
-          "title": "【投融资动态】Mirros天使+融资，融资额超亿美元，投资方为禾赛科技、达晨财智等 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGJJbTRiU0ZSc3dmTERUVzI3N0lQOV9SYTlGU0xPbng3WWN4NndmRzkxbEhhZUY4NDFLLS1xaDZsTHVyLWR5WExCWnhVMF9QOGdpWmVkNFY3WlZoR1ZVOXJJSUx4VUpQS2JyRHZmSTBacnFHRGFNMTJoTS1qek03czltc1BlQzQz?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:26:28 GMT",
-          "source": "搜狐网",
-          "l1": []
-        },
-        {
-          "title": "长鑫存储被移出美国防部“中国军事企业”清单 - cnBeta.COM",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YNl9UNEw1aGhRSmRaTXd1Ykd5WDk4SlRmMzh2czNQVVFjMkpacHhuUFlUenVZX3QwZWhXU01uX3kzQUxDT0pkUkNwTUY0Q0ZDRmc?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 14:53:29 GMT",
-          "source": "cnBeta.COM",
-          "l1": []
-        },
-        {
-          "title": "零跑A10 505激光雷达版值得买吗？落地9.6万配128线激光雷达，3个维度说清+FAQ - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12SDU1eFFqREZyU09Ea2ZFMkZmazlta3Y0WVlpMWZSU0hSWkU3QWlYTzNWb09jblFwRWtrTXUyZ0NoRUM4NW1HbXFSajZ6T3RaWG1sdERjQ2Jub3RjdmZJ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:47:36 GMT",
-          "source": "新浪网",
-          "l1": []
-        },
-        {
-          "title": "刚刚！长鑫存储被移出清单，美光市值蒸发超1300亿 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNak80dGlTYTJQbzlXaVRwbHc1U2lOQTBFWktEYXJCQ3JYdjl6RkJGU2VqbGpTeVpOVlVNUWVCQTNUb2ZDRkFON2pLX3NSNTZINWptYzZwNHVUZmxVbFA2cXFLXzdKNWNTZGxtVkZfUVFaWWdzR2RXWkw3ZFBiX1FxR0RhdUQyeFFB?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:36:00 GMT",
-          "source": "搜狐网",
-          "l1": []
-        },
-        {
-          "title": "长鑫存储被美国移出1260H名单 - 新京报",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtMEk5MjdGLUVRSEgzZkNXUU5ZTkZlc2xXTzE0Smh1Z2M2bnB3NTBNNVF0TU1aM3hIdWFxQm5XWnNYRTBka0wzaUxKbmcyYUpQYWpjNjlzQ3V0NHg5R3dDQkdVTjg?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 02:41:00 GMT",
-          "source": "新京报",
-          "l1": []
-        },
-        {
-          "title": "长鑫科技被移出美国国防部“黑名单” - 大河财立方",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yd0o4QlIwTlhZWjRNdWFEMVg2aVVwUmlmcUx5Q3B0MVVjWGJfT1FPQ25FTXRoWUhyWENlZEQ3QlhheVV5LWg1Q3ZzYmgzTldpbFE?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 02:12:20 GMT",
-          "source": "大河财立方",
-          "l1": []
-        },
-        {
-          "title": "美国将长鑫存储从涉军企业名单移除 - 凤凰网科技",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XaGVucTdCS2UyZUx2Ym5VSGU1ZFp1a2xkb0VIMmp0eDZndGtVQW1ZcjFFS3B6cVVMLWJIOEhad0JqRDFqRGdzejFESE8?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 23:15:09 GMT",
-          "source": "凤凰网科技",
-          "l1": []
-        },
-        {
-          "title": "长鑫存储获美国防部剔出军工企业黑名单美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnlYOFZraWMxRTQwMzY3dWRsWDV4VFV2YUxBN1NYdm01Ty1LbWFxZjVrRVRjN2xVXzU1dGkzbzF6TV9IaU9NQjVhNThRbzFwa0dNdVJqU3dlajVTWXh5Q2hCUDRGeFNTdkxKOGJ5Ylg2eVJ2OGFuVkwtZ1puWTJZbkhyZWEtLV9yMGdR?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:49:00 GMT",
-          "source": "AASTOCKS.com",
-          "l1": []
-        },
-        {
-          "title": "MirroS完成天使+轮融资 今年三轮累计超亿美元 - 观点网",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xSnlFWWh5MUFxaTVHdUhPSWxCMlR2bEtKTWJqeHQxTzJ1VkdvVVlIZF96d0R3SDA4dHBBeTgwMVRXbFM2ZTZWOU01ODFsazVPZHUtenFKck42Zjh2dndPRUZR?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 06:45:14 GMT",
-          "source": "观点网",
-          "l1": []
-        },
-        {
-          "title": "长鑫存储被美国移出1260H名单：苹果等美厂商买中国存储更容易了吗 - 驱动之家",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MaThNSHprV0k2RXB3OVJRdmFhVF9mUE4ydnJKLTFHRWo3T3o0SzJDSUlHZDJNaF9kS3h1aDR6VkhVRXEtVWZMcWh6cmtRQkR0NE43aXMxSi0?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:30:00 GMT",
-          "source": "驱动之家",
-          "l1": []
-        },
-        {
-          "title": "美国国防部将长鑫存储移出“中国军事企业”名单 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2U2TndXRjRaSVRLeFdoZ055bDV1OENiSEFmT0lJWVR1OFpSdnRJOS1iMDRjNktuWFU3THZieWF0Mll2RXp3dDBoYVBtdHJtTjNzN2JTZUJwX0hPVzQ1NVpMQ3p0Sk0yZ0I2b3dZUTZ6VEkxQ0ZSWTRUdG1uM2kxWnQwVkpaYld3?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 03:09:06 GMT",
-          "source": "搜狐网",
-          "l1": []
-        },
-        {
-          "title": "美国将中国晶片制造商长鑫存储从涉军企业名单移除 - 8world",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlJueS1Sd3UwRXpaeHlORkt3bU9Ea0pGQWFkSDR6RFdlRzFybi12X05kbXU5bnhZNk5YekhQbFQyWk9yc0IyeXkxZGMxcm9BQXh3U2hEb1cxOXM5bktCeHEyeGQyQUZsbWNtYXhQa2NzMnlaVnEzVzk2dzN2anI1QnJRVnA2UXZoZTYzVkZBaVVJZTZ3NkFQSjAxaGlmc01Wc3VwVA?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 01:27:32 GMT",
-          "source": "8world",
-          "l1": []
-        },
-        {
-          "title": "隔夜欧美·12月29日 - 大河财立方",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJclFadEpKY0p3MVQ3WGNyOUh5UmRyMjlJeFNfZkRlRlBrQmtGdU9fQjFCdERKN1M0V3FpZ3lyLThRLVlzTU1HS2I4OWEtYXUydlE?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 23:16:53 GMT",
-          "source": "大河财立方",
-          "l1": []
-        },
-        {
-          "title": "意外！中国巨头被美国防部移出黑名单 - 焦点新闻",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JMmR5cW9TTWZjQVMwT1dHRFExMldaa05Fd0s0VGwyQ1dVaUhaOXF3NHZMWFZsckZ1R1ZCSHhHclhjZnBHWkxnQUVBWnh6dXktVE5rcmhLRy1SZ3NVU1B5d2ZB?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:44:10 GMT",
-          "source": "焦点新闻",
-          "l1": []
-        },
-        {
-          "title": "中国DRAM大厂长鑫存储 被美国防部移出黑名单 - KLSE Screener",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPNUI0VTd1SEI2LVNUeW1xYmtqSzVlVWZVb0VreEU0SEhpcnNIVGhlcjNjbG80eDdGd0d4WlhIdmI1UV8xMWVqbmdQM0U3TmQ4WkFmODNDRHlTNUVGRlpkT3BWU3M5RDVZSy10ZENRUlB6dEtUZV9vbDBNWHZWRXE4Y2dETjRGc05DazhicER0N2pxelEyME5MQnhiMV9Ibks2c3ROb3B5R2FkSzNqZWgzQXhsVF9SNmxEb2c0bGNEbEF2V1ZHbjNRSTZRVXJ1RkRIaHpjTkdhTTR0anJ5SEdvS3hES3ZxelhlYWYyQmJvcTBUWXMtZUwtYlhPY3p3NzdlQUQwZ2RXMXlGdk1sdDFuYjdNazgyMTNCeEx5NFhTQTZEaWI3Rl9nVjhldjR6V3dhUUpsejYyaWdGOGFrSXc?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:37:54 GMT",
-          "source": "KLSE Screener",
-          "l1": []
-        },
-        {
-          "title": "美国将中国晶片巨头长鑫科技移出涉军企业名单 - 联合日报",
-          "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNc1RSazB1RG5ZSnVWOGluOHRDNDktRG04eFdBcmo0cVZuNl83Qm9DX2FUNFN1dkdHbXBNSUZ1clgtcElYUVg1TDdZLXA4cFpxd21fSXZLTEV6TzhyUUQ5NXVDelBOWFZCRU1kMV9PcFJmRzMybGhyV3k4aDdpZzM1c1NMNHdwc1A4VWJrdTFGTGstT0lvdTVPV29MOVZxWUJrXzNsOHNLVTlQNW5VS2NkTnlJWktXUGg5NUpuYXdGZmtxOVRjcGVzbnpkY2VTS2V2aWF4YjNmOHJGLXcyNWtVRWtLVGJUQUlfenUtUDB4UEYzUTV6R25qZ2tVek1iazNyTXVoZV9XXzNzLWlvZ3AtSjc1bEZ1d3JqZGo1Tl9DWmZMNjlZVlJ5allUWHM4OTlrVkdQb3FuM0Ytb1RhSnhQRXRuVFpGUk5LWDc2VDFzekV0aW1CQmQyQW14Tk13WWZaaktBbldKbkhJa2tB?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 02:46:49 GMT",
-          "source": "联合日报",
-          "l1": []
-        },
-        {
-          "title": "五角大楼拟将长鑫存储移出中国军方名单，但2027年联邦禁令仍有效 - Cryptopolitan",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRW5tNVFMUHFMWk14UVVORGEwcVBOYTcxaVpwUXE4VF95Q01ucm5kOUt6TWtLaU85alVsbXlKbXI1V2lUbXNtQnkwSjhGamNNaTdqZjBFR2dxMU8ycWNZNTZwaUItVzdPVTBuWTJUaTF4MjJDdlFoNWd4elZTQjVDbw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 21:46:12 GMT",
-          "source": "Cryptopolitan",
-          "l1": []
-        },
-        {
-          "title": "长鑫存储抗辩奏效？ 美国移除涉军企黑名单 - KLSE Screener",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNaEJrbERjM1NGN0p6SEVNNXd5YXdCbkNFNjk3TUJkeWstQmg0dUhBbkNYS19sdl9ZM0pfNEVlSlZHOUF5ZnF0N3AzT1lDTTI0UldLY1dUVkdZSUxlU3Z0YmswZHRBTVFaOVZ3QXl2UEFKQ0ZRRzhnZTlxcl94ZjBWdlB6RkRTUTVFNURkNDMyT3RaX2h1aEtsN1Q5UEktOHREQ2FZWV9TUGo2Ym4wNFJQVl9RVnNtcm1BMUpXbFNxcF9Yb09HcFNUV2xPQks5dDFlTDNENk5xaWNicUJwd2E4YWR4eVE3LTk4VFhTd2REbVZnRnhzZ1BtYnRTMGIyVzNmcmlGaTgyd2xYTkp0czVYV0wzbEVjRWpldmthWjBlUWp5X1hlU1RuX0lpbFNJVFdqQmdIMnNza0E?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 03:42:00 GMT",
-          "source": "KLSE Screener",
-          "l1": []
-        },
-        {
-          "title": "这届智驾供应商，做起了“两轮车”生意 - 36Kr",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FY3pWd2xPYnIwTTJrc0NDWnc3ZW55ZzhmUFBhRkVHM1M2a09GMjl3SmtwQnJNN0g5YlFpZmUxNUtIWEgwYkFPR2hMNkRJU3V3?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 00:02:58 GMT",
-          "source": "36Kr",
-          "l1": []
-        },
-        {
-          "title": "零跑A10 505激光雷达版多少钱？8.68万顶配落地费用与购车权益全解析+FAQ - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CTnpNSnZoN1VZcmozNzZaNDJLWkhneDRhNTJQYTBnSjRhSk1wQU9IVzVwNVEzUEhwWTl0REVQMnJKbDFhYndzejdCd19RV0RjTENEbTQ1Y0xFdFQxY3hz?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:13:15 GMT",
+          "title": "自动避让系统的车有哪些？2026年这5款车型值得看？3个维度说清+FAQ - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sU0ZDU0pPMlBCM09QMjJvVkFxMk5aSXUzNmJaWjVvQ05XcVdJbl9SSk5BSkhEV2pfOW82OElvRUtiajZkR1R1Mmp3aHdnc3dicEFGZUU5bFRkblh3bTlj?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 08:55:51 GMT",
           "source": "新浪网",
           "l1": []
         },
@@ -1660,23 +1942,23 @@
           "l1": []
         },
         {
-          "title": "零跑A10/比亚迪海鸥/捷达M6：10万以内带城市NOA最便宜车型是哪台？配置与门槛价+FAQ - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qT3I5V2M5dFR1TEhQYXptYkhuTFkxcGNodW1VR0xxR3NtMnhya0VKZEhBOVpGblhob2FnUElTeGo1R2d1YkRua0pIZ2R4QUE4bEQ1NUtKT0FHZmVDS1hN?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:07:23 GMT",
-          "source": "新浪网",
+          "title": "长鑫被美方移出清单：海外竞争，别只靠技术，还要学会用规则 - 潮起网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ROGllZWF6VHltZWFqN3JPSFhVS0Y1M3gtQVV0MkkwYm1PVGU5dFlXcE8ydEYxX0pydmtweXBsMDlIZUc1STkwaWt6NG94d09hNlAzUmMzbUhyTXlsX09OZDk1cw?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 10:30:48 GMT",
+          "source": "潮起网",
           "l1": []
         },
         {
-          "title": "坦克500 Hi4-T值得买吗？33.5万起，3个维度说清+FAQ - 新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GTkppVExEMzhJUnZ4OG5jaHJxanZSLWJaRXZUMVcyMzV2NWVCeVVBR0FjLVpVQnFaOGI5alZEa0tNcHc4LUJsd2F4em1haVJNa2VmWGJiX1Z6RVRGdjhF?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 03:24:29 GMT",
-          "source": "新浪网",
+          "title": "从整机交付到零部件配套，四家物理AI概念股的商业化进展_行业新闻 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJenQ5ZHlUbU5OOEswLWozd0N6Y0hXTC1GbUd6OEV1NU1sRDQ2QnR5Z2s0a3l3b0ZEWmJWN3JVX09sVUIzdnhhT2g3aUpULW5nYUdOUU1KTWdydzM3RDBycEFtTkg?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 07:03:19 GMT",
+          "source": "证券之星",
           "l1": []
         },
         {
           "title": "为300万天神之眼C用户免费升级城市领航，比亚迪到底图什么？ - 汽车之家",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JcHZZN3NPNVdGckd2NlNtZEpjR3B2ODFudmhTei1zbExySlZRa21VcUpBVkFHOWxISThJbURTdzY2aUxmMFdUY0UtTFRUTlI5MVRJMUFNWXRyaHZHMnB3Q0RiWXUzaDdVanpV?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 04:56:57 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTNWNQempTYXhSQ2EyQ09sZkpRbGxVVnpmbGlOLW90ajdyRVhFVkh2T0xGQ1BEM2wtc0x5MzJRSWlGXzFZa3Y4WmlkdVQwRlFYWkNURkVVdEp4YnM?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 04:59:49 GMT",
           "source": "汽车之家",
           "l1": []
         },
